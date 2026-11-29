@@ -1,214 +1,266 @@
 {
-  "updated": "2026-11-22",
-  "today_date": "2026-11-22",
-  "tomorrow_date": "2026-11-23",
-  "note": "Sunday 22 November 2026: 16 matches today in the six leagues. All times UTC.",
+  "updated": "2026-11-29",
+  "today_date": "2026-11-29",
+  "tomorrow_date": "2026-11-30",
+  "note": "Sunday 29 November 2026: 20 matches today in the six leagues. All times UTC.",
   "live": [],
   "today": [
     {
-      "id": "juventus-venezia-2026-11-22",
-      "home": "Juventus FC",
-      "away": "Venezia FC",
+      "id": "udinese-fiorentina-2026-11-29",
+      "home": "Udinese Calcio",
+      "away": "ACF Fiorentina",
       "league": "serie-a",
       "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Allianz Stadium",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadio Friuli",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "11:30"
     },
     {
-      "id": "barcelona-villarreal-2026-11-22",
-      "home": "FC Barcelona",
-      "away": "Villarreal CF",
+      "id": "everton-liverpool-2026-11-29",
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Hill Dickinson Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "12:00"
+    },
+    {
+      "id": "valencia-osasuna-2026-11-29",
+      "home": "Valencia CF",
+      "away": "CA Osasuna",
       "league": "la-liga",
       "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Spotify Camp Nou",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Mestalla Stadium",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "13:00"
     },
     {
-      "id": "hull-city-brighton-2026-11-22",
-      "home": "Hull City",
-      "away": "Brighton & Hove Albion",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "The MKM Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "bologna-udinese-2026-11-22",
-      "home": "Bologna FC",
-      "away": "Udinese Calcio",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Renato Dall'Ara",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "sassuolo-genoa-2026-11-22",
+      "id": "sassuolo-napoli-2026-11-29",
       "home": "US Sassuolo Calcio",
-      "away": "Genoa CFC",
+      "away": "SSC Napoli",
       "league": "serie-a",
       "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
       "venue": "Mapei Stadium",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "14:00"
     },
     {
-      "id": "paris-fc-angers-2026-11-22",
-      "home": "Paris FC",
-      "away": "Angers SCO",
+      "id": "auxerre-marseille-2026-11-29",
+      "home": "AJ Auxerre",
+      "away": "Olympique de Marseille",
       "league": "ligue-1",
       "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade Jean Bouin",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stade de l'Abbé-Deschamps",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "14:00"
     },
     {
-      "id": "augsburg-mainz-2026-11-22",
-      "home": "FC Augsburg",
-      "away": "1. FSV Mainz 05",
+      "id": "brighton-newcastle-united-2026-11-29",
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "American Express Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "crystal-palace-hull-city-2026-11-29",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Selhurst Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "fulham-bournemouth-2026-11-29",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Craven Cottage",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "sunderland-tottenham-hotspur-2026-11-29",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadium of Light",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "freiburg-rb-leipzig-2026-11-29",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
       "league": "bundesliga",
       "league_name": "Bundesliga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "WWK Arena",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Europa-Park Stadion",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "14:30"
     },
     {
-      "id": "racing-santander-real-sociedad-2026-11-22",
-      "home": "Racing Santander",
-      "away": "Real Sociedad",
+      "id": "deportivo-la-coruna-barcelona-2026-11-29",
+      "home": "Deportivo La Coruña",
+      "away": "FC Barcelona",
       "league": "la-liga",
       "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "El Sardineros",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Riazor",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "15:15"
     },
     {
-      "id": "lorient-rennes-2026-11-22",
-      "home": "FC Lorient",
+      "id": "toulouse-rennes-2026-11-29",
+      "home": "Toulouse FC",
       "away": "Stade Rennais",
       "league": "ligue-1",
       "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade du Moustoir - Yves Allainmat",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadium Municipal de Toulouse",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "16:15"
     },
     {
-      "id": "liverpool-manchester-united-2026-11-22",
-      "home": "Liverpool",
-      "away": "Manchester United",
+      "id": "arsenal-manchester-city-2026-11-29",
+      "home": "Arsenal",
+      "away": "Manchester City",
       "league": "premier-league",
       "league_name": "Premier League",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Anfield",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Emirates Stadium",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "16:30"
     },
     {
-      "id": "werder-bremen-hamburg-2026-11-22",
-      "home": "SV Werder Bremen",
-      "away": "Hamburger SV",
+      "id": "hoffenheim-augsburg-2026-11-29",
+      "home": "TSG Hoffenheim",
+      "away": "FC Augsburg",
       "league": "bundesliga",
       "league_name": "Bundesliga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Weserstadion",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "PreZero Arena",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "16:30"
     },
     {
-      "id": "ac-milan-frosinone-2026-11-22",
-      "home": "AC Milan",
-      "away": "Frosinone Calcio",
+      "id": "roma-monza-2026-11-29",
+      "home": "AS Roma",
+      "away": "AC Monza",
       "league": "serie-a",
       "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "San Siro",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Olimpico",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "17:00"
     },
     {
-      "id": "osasuna-malaga-2026-11-22",
-      "home": "CA Osasuna",
-      "away": "Málaga CF",
+      "id": "celta-vigo-villarreal-2026-11-29",
+      "home": "Celta Vigo",
+      "away": "Villarreal CF",
       "league": "la-liga",
       "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "El Sadar",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Balaidos",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "17:30"
     },
     {
-      "id": "atalanta-inter-milan-2026-11-22",
-      "home": "Atalanta BC",
-      "away": "Inter Milan",
+      "id": "borussia-dortmund-bayer-leverkusen-2026-11-29",
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Signal Iduna Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "18:30"
+    },
+    {
+      "id": "como-juventus-2026-11-29",
+      "home": "Como 1907",
+      "away": "Juventus FC",
       "league": "serie-a",
       "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "New Balance Arena",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Giuseppe Sinigaglia",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "19:45"
     },
     {
-      "id": "marseille-le-mans-2026-11-22",
-      "home": "Olympique de Marseille",
-      "away": "Le Mans FC",
+      "id": "lyon-monaco-2026-11-29",
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco",
       "league": "ligue-1",
       "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade Vélodrome",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Groupama Stadium",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "19:45"
     },
     {
-      "id": "getafe-atletico-madrid-2026-11-22",
-      "home": "Getafe CF",
-      "away": "Atlético Madrid",
+      "id": "real-sociedad-sevilla-2026-11-29",
+      "home": "Real Sociedad",
+      "away": "Sevilla FC",
       "league": "la-liga",
       "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Estadio Coliseum",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Reale Arena",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "20:00"
@@ -216,293 +268,46 @@
   ],
   "tomorrow": [
     {
-      "id": "monza-fiorentina-2026-11-23",
-      "home": "AC Monza",
-      "away": "ACF Fiorentina",
+      "id": "lecce-atalanta-2026-11-30",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
       "league": "serie-a",
       "league_name": "Serie A",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "U-Power Stadium",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "Via Del Mare",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "17:30"
+    },
+    {
+      "id": "cagliari-ac-milan-2026-11-30",
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "Unipol Domus",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "19:45"
     },
     {
-      "id": "brentford-everton-2026-11-23",
-      "home": "Brentford",
-      "away": "Everton",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "Gtech Community Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "20:00"
-    },
-    {
-      "id": "levante-elche-cf-2026-11-23",
-      "home": "Levante UD",
-      "away": "Elche CF",
+      "id": "espanyol-getafe-2026-11-30",
+      "home": "RCD Espanyol",
+      "away": "Getafe CF",
       "league": "la-liga",
       "league_name": "La Liga",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "Estadi Ciutat de València",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "RCDE Stadium",
       "channel": "beIN Sports",
       "status": "scheduled",
       "time": "20:00"
     }
   ],
   "upcoming": [
-    {
-      "id": "juventus-venezia-2026-11-22",
-      "home": "Juventus FC",
-      "away": "Venezia FC",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Allianz Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "11:30"
-    },
-    {
-      "id": "barcelona-villarreal-2026-11-22",
-      "home": "FC Barcelona",
-      "away": "Villarreal CF",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Spotify Camp Nou",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "13:00"
-    },
-    {
-      "id": "hull-city-brighton-2026-11-22",
-      "home": "Hull City",
-      "away": "Brighton & Hove Albion",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "The MKM Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "bologna-udinese-2026-11-22",
-      "home": "Bologna FC",
-      "away": "Udinese Calcio",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Renato Dall'Ara",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "sassuolo-genoa-2026-11-22",
-      "home": "US Sassuolo Calcio",
-      "away": "Genoa CFC",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Mapei Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "paris-fc-angers-2026-11-22",
-      "home": "Paris FC",
-      "away": "Angers SCO",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade Jean Bouin",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:00"
-    },
-    {
-      "id": "augsburg-mainz-2026-11-22",
-      "home": "FC Augsburg",
-      "away": "1. FSV Mainz 05",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "WWK Arena",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "14:30"
-    },
-    {
-      "id": "racing-santander-real-sociedad-2026-11-22",
-      "home": "Racing Santander",
-      "away": "Real Sociedad",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "El Sardineros",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "15:15"
-    },
-    {
-      "id": "lorient-rennes-2026-11-22",
-      "home": "FC Lorient",
-      "away": "Stade Rennais",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade du Moustoir - Yves Allainmat",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "16:15"
-    },
-    {
-      "id": "liverpool-manchester-united-2026-11-22",
-      "home": "Liverpool",
-      "away": "Manchester United",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Anfield",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "16:30"
-    },
-    {
-      "id": "werder-bremen-hamburg-2026-11-22",
-      "home": "SV Werder Bremen",
-      "away": "Hamburger SV",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Weserstadion",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "16:30"
-    },
-    {
-      "id": "ac-milan-frosinone-2026-11-22",
-      "home": "AC Milan",
-      "away": "Frosinone Calcio",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "San Siro",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "17:00"
-    },
-    {
-      "id": "osasuna-malaga-2026-11-22",
-      "home": "CA Osasuna",
-      "away": "Málaga CF",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "El Sadar",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "17:30"
-    },
-    {
-      "id": "atalanta-inter-milan-2026-11-22",
-      "home": "Atalanta BC",
-      "away": "Inter Milan",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "New Balance Arena",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "19:45"
-    },
-    {
-      "id": "marseille-le-mans-2026-11-22",
-      "home": "Olympique de Marseille",
-      "away": "Le Mans FC",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Stade Vélodrome",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "19:45"
-    },
-    {
-      "id": "getafe-atletico-madrid-2026-11-22",
-      "home": "Getafe CF",
-      "away": "Atlético Madrid",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-22",
-      "source": "ESPN (site.api.espn.com) — 22 November 2026",
-      "venue": "Estadio Coliseum",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "20:00"
-    },
-    {
-      "id": "monza-fiorentina-2026-11-23",
-      "home": "AC Monza",
-      "away": "ACF Fiorentina",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "U-Power Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "19:45"
-    },
-    {
-      "id": "brentford-everton-2026-11-23",
-      "home": "Brentford",
-      "away": "Everton",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "Gtech Community Stadium",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "20:00"
-    },
-    {
-      "id": "levante-elche-cf-2026-11-23",
-      "home": "Levante UD",
-      "away": "Elche CF",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-23",
-      "source": "ESPN (site.api.espn.com) — 23 November 2026",
-      "venue": "Estadi Ciutat de València",
-      "channel": "beIN Sports",
-      "status": "scheduled",
-      "time": "20:00"
-    },
     {
       "id": "codm-rcaz-2026-11-27",
       "home": "CODM Meknès",
@@ -606,9 +411,2638 @@
       "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
       "venue": "To be confirmed",
       "channel": "Arryadia TNT"
+    },
+    {
+      "id": "udinese-fiorentina-2026-11-29",
+      "home": "Udinese Calcio",
+      "away": "ACF Fiorentina",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadio Friuli",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "11:30"
+    },
+    {
+      "id": "everton-liverpool-2026-11-29",
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Hill Dickinson Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "12:00"
+    },
+    {
+      "id": "valencia-osasuna-2026-11-29",
+      "home": "Valencia CF",
+      "away": "CA Osasuna",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Mestalla Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "13:00"
+    },
+    {
+      "id": "sassuolo-napoli-2026-11-29",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Mapei Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:00"
+    },
+    {
+      "id": "auxerre-marseille-2026-11-29",
+      "home": "AJ Auxerre",
+      "away": "Olympique de Marseille",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stade de l'Abbé-Deschamps",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:00"
+    },
+    {
+      "id": "brighton-newcastle-united-2026-11-29",
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "American Express Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "crystal-palace-hull-city-2026-11-29",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Selhurst Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "fulham-bournemouth-2026-11-29",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Craven Cottage",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "sunderland-tottenham-hotspur-2026-11-29",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadium of Light",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:05"
+    },
+    {
+      "id": "freiburg-rb-leipzig-2026-11-29",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Europa-Park Stadion",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "14:30"
+    },
+    {
+      "id": "deportivo-la-coruna-barcelona-2026-11-29",
+      "home": "Deportivo La Coruña",
+      "away": "FC Barcelona",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Riazor",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "15:15"
+    },
+    {
+      "id": "toulouse-rennes-2026-11-29",
+      "home": "Toulouse FC",
+      "away": "Stade Rennais",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Stadium Municipal de Toulouse",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "16:15"
+    },
+    {
+      "id": "arsenal-manchester-city-2026-11-29",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Emirates Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "16:30"
+    },
+    {
+      "id": "hoffenheim-augsburg-2026-11-29",
+      "home": "TSG Hoffenheim",
+      "away": "FC Augsburg",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "PreZero Arena",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "16:30"
+    },
+    {
+      "id": "roma-monza-2026-11-29",
+      "home": "AS Roma",
+      "away": "AC Monza",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Olimpico",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "17:00"
+    },
+    {
+      "id": "celta-vigo-villarreal-2026-11-29",
+      "home": "Celta Vigo",
+      "away": "Villarreal CF",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Balaidos",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "17:30"
+    },
+    {
+      "id": "borussia-dortmund-bayer-leverkusen-2026-11-29",
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Signal Iduna Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "18:30"
+    },
+    {
+      "id": "como-juventus-2026-11-29",
+      "home": "Como 1907",
+      "away": "Juventus FC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Giuseppe Sinigaglia",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:45"
+    },
+    {
+      "id": "lyon-monaco-2026-11-29",
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Groupama Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:45"
+    },
+    {
+      "id": "real-sociedad-sevilla-2026-11-29",
+      "home": "Real Sociedad",
+      "away": "Sevilla FC",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-29",
+      "source": "ESPN (site.api.espn.com) — 29 November 2026",
+      "venue": "Reale Arena",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:00"
+    },
+    {
+      "id": "lecce-atalanta-2026-11-30",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "Via Del Mare",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "17:30"
+    },
+    {
+      "id": "cagliari-ac-milan-2026-11-30",
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "Unipol Domus",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:45"
+    },
+    {
+      "id": "espanyol-getafe-2026-11-30",
+      "home": "RCD Espanyol",
+      "away": "Getafe CF",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-30",
+      "source": "ESPN (site.api.espn.com) — 30 November 2026",
+      "venue": "RCDE Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:00"
+    },
+    {
+      "id": "coventry-city-ipswich-town-2026-12-01",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-01",
+      "source": "ESPN (site.api.espn.com) — 1 December 2026",
+      "venue": "Coventry Building Society Arena",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:00"
+    },
+    {
+      "id": "real-sociedad-real-madrid-2026-12-02",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Reale Arena",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "18:00"
+    },
+    {
+      "id": "chelsea-crystal-palace-2026-12-02",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Stamford Bridge",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:30"
+    },
+    {
+      "id": "hull-city-nottingham-forest-2026-12-02",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "The MKM Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:30"
+    },
+    {
+      "id": "liverpool-sunderland-2026-12-02",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Anfield",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:30"
+    },
+    {
+      "id": "manchester-city-leeds-united-2026-12-02",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Etihad Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "19:30"
+    },
+    {
+      "id": "bournemouth-brighton-2026-12-02",
+      "home": "Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Vitality Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:15"
+    },
+    {
+      "id": "aston-villa-everton-2026-12-02",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Villa Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:15"
+    },
+    {
+      "id": "brentford-arsenal-2026-12-02",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Gtech Community Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:15"
+    },
+    {
+      "id": "newcastle-united-manchester-united-2026-12-02",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "St. James' Park",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:15"
+    },
+    {
+      "id": "barcelona-atletico-madrid-2026-12-02",
+      "home": "FC Barcelona",
+      "away": "Atlético Madrid",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-12-02",
+      "source": "ESPN (site.api.espn.com) — 2 December 2026",
+      "venue": "Spotify Camp Nou",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:30"
+    },
+    {
+      "id": "tottenham-hotspur-fulham-2026-12-03",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-12-03",
+      "source": "ESPN (site.api.espn.com) — 3 December 2026",
+      "venue": "Tottenham Hotspur Stadium",
+      "channel": "beIN Sports",
+      "status": "scheduled",
+      "time": "20:00"
     }
   ],
   "results": [
+    {
+      "id": "leeds-united-coventry-city-2026-11-28",
+      "home": "Leeds United",
+      "away": "Coventry City",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Elland Road",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 53,
+        "shots_home": 22,
+        "shots_on_target_home": 6,
+        "corners_home": 9,
+        "possession_away": 46,
+        "shots_away": 8,
+        "shots_on_target_away": 3,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "40",
+          "team": "Leeds United",
+          "player": "Dominic Calvert-Lewin",
+          "type": "Goal"
+        },
+        {
+          "minute": "45",
+          "team": "Leeds United",
+          "player": "Sean Longstaff",
+          "type": "Goal"
+        },
+        {
+          "minute": "66",
+          "team": "Leeds United",
+          "player": "Sean Longstaff",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "manchester-united-brentford-2026-11-28",
+      "home": "Manchester United",
+      "away": "Brentford",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Old Trafford",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 4,
+      "stats": {
+        "possession_home": 59,
+        "shots_home": 25,
+        "shots_on_target_home": 8,
+        "corners_home": 5,
+        "possession_away": 40,
+        "shots_away": 12,
+        "shots_on_target_away": 4,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "19",
+          "team": "Brentford",
+          "player": "Callum Wilson",
+          "type": "Goal"
+        },
+        {
+          "minute": "32",
+          "team": "Brentford",
+          "player": "Callum Wilson",
+          "type": "Goal"
+        },
+        {
+          "minute": "82",
+          "team": "Brentford",
+          "player": "Kristoffer Ajer",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+1",
+          "team": "Brentford",
+          "player": "Kevin Schade",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "ipswich-town-aston-villa-2026-11-28",
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Portman Road",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 33,
+        "shots_home": 14,
+        "shots_on_target_home": 5,
+        "corners_home": 4,
+        "possession_away": 66,
+        "shots_away": 21,
+        "shots_on_target_away": 8,
+        "corners_away": 7,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "16",
+          "team": "Aston Villa",
+          "player": "Alysson",
+          "type": "Goal"
+        },
+        {
+          "minute": "18",
+          "team": "Ipswich Town",
+          "player": "Emersonn",
+          "type": "Goal"
+        },
+        {
+          "minute": "26",
+          "team": "Aston Villa",
+          "player": "João Gomes",
+          "type": "Goal"
+        },
+        {
+          "minute": "56",
+          "team": "Ipswich Town",
+          "player": "Leif Davis",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "real-betis-rayo-vallecano-2026-11-28",
+      "home": "Real Betis",
+      "away": "Rayo Vallecano",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Estadio La Cartuja",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 54,
+        "shots_home": 14,
+        "shots_on_target_home": 5,
+        "corners_home": 9,
+        "possession_away": 45,
+        "shots_away": 13,
+        "shots_on_target_away": 4,
+        "corners_away": 2,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "72",
+          "team": "Rayo Vallecano",
+          "player": "Jorge de Frutos",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "malaga-athletic-bilbao-2026-11-28",
+      "home": "Málaga CF",
+      "away": "Athletic Bilbao",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "La Rosaleda",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 4,
+      "stats": {
+        "possession_home": 50,
+        "shots_home": 18,
+        "shots_on_target_home": 5,
+        "corners_home": 9,
+        "possession_away": 49,
+        "shots_away": 15,
+        "shots_on_target_away": 8,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "27",
+          "team": "Athletic Bilbao",
+          "player": "Oihan Sancet",
+          "type": "Goal"
+        },
+        {
+          "minute": "34",
+          "team": "Athletic Bilbao",
+          "player": "Álex Berenguer",
+          "type": "Goal"
+        },
+        {
+          "minute": "36",
+          "team": "Málaga CF",
+          "player": "Jens Cajuste",
+          "type": "Goal"
+        },
+        {
+          "minute": "38",
+          "team": "Athletic Bilbao",
+          "player": "Nico Williams",
+          "type": "Goal"
+        },
+        {
+          "minute": "44",
+          "team": "Athletic Bilbao",
+          "player": "Hugo Rincón",
+          "type": "Goal"
+        },
+        {
+          "minute": "49",
+          "team": "Málaga CF",
+          "player": "Adrián Niño",
+          "type": "Goal"
+        },
+        {
+          "minute": "82",
+          "team": "Málaga CF",
+          "player": "Adrián Niño",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "elche-cf-atletico-madrid-2026-11-28",
+      "home": "Elche CF",
+      "away": "Atlético Madrid",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Estadio Martínez Valero",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 52,
+        "shots_home": 10,
+        "shots_on_target_home": 5,
+        "corners_home": 5,
+        "possession_away": 47,
+        "shots_away": 14,
+        "shots_on_target_away": 4,
+        "corners_away": 1,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "5",
+          "team": "Atlético Madrid",
+          "player": "Alejandro Grimaldo",
+          "type": "Goal"
+        },
+        {
+          "minute": "7",
+          "team": "Atlético Madrid",
+          "player": "Lee Kang-In",
+          "type": "Goal"
+        },
+        {
+          "minute": "26",
+          "team": "Elche CF",
+          "player": "Martim Neto",
+          "type": "Goal"
+        },
+        {
+          "minute": "41",
+          "team": "Atlético Madrid",
+          "player": "Julián Álvarez",
+          "type": "Goal"
+        },
+        {
+          "minute": "48",
+          "team": "Elche CF",
+          "player": "Buba Sangaré",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "real-madrid-alaves-2026-11-28",
+      "home": "Real Madrid",
+      "away": "Deportivo Alavés",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Santiago Bernabéu",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 74,
+        "shots_home": 24,
+        "shots_on_target_home": 7,
+        "corners_home": 13,
+        "possession_away": 25,
+        "shots_away": 8,
+        "shots_on_target_away": 2,
+        "corners_away": 1,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "22",
+          "team": "Deportivo Alavés",
+          "player": "Toni Martínez",
+          "type": "Goal"
+        },
+        {
+          "minute": "61",
+          "team": "Deportivo Alavés",
+          "player": "Ángel Pérez",
+          "type": "Goal"
+        },
+        {
+          "minute": "69",
+          "team": "Real Madrid",
+          "player": "Kylian Mbappé",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "frosinone-parma-2026-11-28",
+      "home": "Frosinone Calcio",
+      "away": "Parma Calcio",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Stadio Benito Stirpe",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 54,
+        "shots_home": 21,
+        "shots_on_target_home": 10,
+        "corners_home": 10,
+        "possession_away": 45,
+        "shots_away": 14,
+        "shots_on_target_away": 4,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "55",
+          "team": "Frosinone Calcio",
+          "player": "Tomas Bobcek",
+          "type": "Goal"
+        },
+        {
+          "minute": "61",
+          "team": "Frosinone Calcio",
+          "player": "Tomas Bobcek",
+          "type": "Goal"
+        },
+        {
+          "minute": "79",
+          "team": "Frosinone Calcio",
+          "player": "Tomas Bobcek",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "torino-lazio-2026-11-28",
+      "home": "Torino FC",
+      "away": "SS Lazio",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Stadio Olimpico Grande Torino",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 40,
+        "shots_home": 12,
+        "shots_on_target_home": 7,
+        "corners_home": 3,
+        "possession_away": 59,
+        "shots_away": 20,
+        "shots_on_target_away": 4,
+        "corners_away": 8,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "42",
+          "team": "SS Lazio",
+          "player": "Oliver Provstgaard",
+          "type": "Goal"
+        },
+        {
+          "minute": "44",
+          "team": "SS Lazio",
+          "player": "Gustav Isaksen",
+          "type": "Goal"
+        },
+        {
+          "minute": "62",
+          "team": "Torino FC",
+          "player": "Ché Adams",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "inter-milan-genoa-2026-11-28",
+      "home": "Inter Milan",
+      "away": "Genoa CFC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "San Siro",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 71,
+        "shots_home": 15,
+        "shots_on_target_home": 4,
+        "corners_home": 4,
+        "possession_away": 28,
+        "shots_away": 11,
+        "shots_on_target_away": 3,
+        "corners_away": 7,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "29",
+          "team": "Inter Milan",
+          "player": "Lautaro Martínez",
+          "type": "Goal"
+        },
+        {
+          "minute": "40",
+          "team": "Inter Milan",
+          "player": "Marcus Thuram",
+          "type": "Goal"
+        },
+        {
+          "minute": "45+3",
+          "team": "Inter Milan",
+          "player": "Petar Sucic",
+          "type": "Goal"
+        },
+        {
+          "minute": "54",
+          "team": "Inter Milan",
+          "player": "Marcus Thuram",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "koln-elversberg-2026-11-28",
+      "home": "1. FC Köln",
+      "away": "SV Elversberg",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "RheinEnergieStadion",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 5,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 46,
+        "shots_home": 19,
+        "shots_on_target_home": 6,
+        "corners_home": 5,
+        "possession_away": 53,
+        "shots_away": 24,
+        "shots_on_target_away": 6,
+        "corners_away": 10,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "8",
+          "team": "1. FC Köln",
+          "player": "Marius Bulter",
+          "type": "Goal"
+        },
+        {
+          "minute": "16",
+          "team": "1. FC Köln",
+          "player": "Said El Mala",
+          "type": "Goal"
+        },
+        {
+          "minute": "39",
+          "team": "1. FC Köln",
+          "player": "Marius Bulter",
+          "type": "Goal"
+        },
+        {
+          "minute": "63",
+          "team": "1. FC Köln",
+          "player": "Marius Bulter",
+          "type": "Goal"
+        },
+        {
+          "minute": "68",
+          "team": "1. FC Köln",
+          "player": "Said El Mala",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "hamburg-bayern-munich-2026-11-28",
+      "home": "Hamburger SV",
+      "away": "FC Bayern Munich",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Volksparkstadion",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 26,
+        "shots_home": 9,
+        "shots_on_target_home": 3,
+        "corners_home": 4,
+        "possession_away": 73,
+        "shots_away": 11,
+        "shots_on_target_away": 0,
+        "corners_away": 4,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      }
+    },
+    {
+      "id": "mainz-union-berlin-2026-11-28",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Union Berlin",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "MEWA ARENA",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 51,
+        "shots_home": 17,
+        "shots_on_target_home": 6,
+        "corners_home": 6,
+        "possession_away": 48,
+        "shots_away": 10,
+        "shots_on_target_away": 4,
+        "corners_away": 4,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "37",
+          "team": "1. FC Union Berlin",
+          "player": "Janik Haberer",
+          "type": "Goal"
+        },
+        {
+          "minute": "85",
+          "team": "1. FSV Mainz 05",
+          "player": "Phillip Tietz",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+2",
+          "team": "1. FSV Mainz 05",
+          "player": "Anthony Caci",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "paderborn-schalke-04-2026-11-28",
+      "home": "SC Paderborn 07",
+      "away": "FC Schalke 04",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Home Deluxe Arena",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 8,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 56,
+        "shots_home": 24,
+        "shots_on_target_home": 11,
+        "corners_home": 2,
+        "possession_away": 43,
+        "shots_away": 8,
+        "shots_on_target_away": 3,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "21",
+          "team": "SC Paderborn 07",
+          "player": "Jano Horst",
+          "type": "Goal"
+        },
+        {
+          "minute": "39",
+          "team": "SC Paderborn 07",
+          "player": "Stefano Marino",
+          "type": "Goal"
+        },
+        {
+          "minute": "45+4",
+          "team": "SC Paderborn 07",
+          "player": "Stefano Marino",
+          "type": "Goal"
+        },
+        {
+          "minute": "55",
+          "team": "SC Paderborn 07",
+          "player": "Steffen Tigges",
+          "type": "Goal"
+        },
+        {
+          "minute": "57",
+          "team": "SC Paderborn 07",
+          "player": "Stefano Marino",
+          "type": "Goal"
+        },
+        {
+          "minute": "59",
+          "team": "FC Schalke 04",
+          "player": "Adil Aouchiche",
+          "type": "Goal"
+        },
+        {
+          "minute": "73",
+          "team": "SC Paderborn 07",
+          "player": "Deniz Zeitler",
+          "type": "Goal"
+        },
+        {
+          "minute": "85",
+          "team": "SC Paderborn 07",
+          "player": "Gabriel Vidovic",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+5",
+          "team": "SC Paderborn 07",
+          "player": "Felix Götze",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "stuttgart-eintracht-frankfurt-2026-11-28",
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "MHPArena",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 47,
+        "shots_home": 19,
+        "shots_on_target_home": 5,
+        "corners_home": 6,
+        "possession_away": 52,
+        "shots_away": 20,
+        "shots_on_target_away": 7,
+        "corners_away": 8,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "42",
+          "team": "VfB Stuttgart",
+          "player": "Grischa Prömel",
+          "type": "Goal"
+        },
+        {
+          "minute": "45+2",
+          "team": "Eintracht Frankfurt",
+          "player": "Ansgar Knauff",
+          "type": "Goal"
+        },
+        {
+          "minute": "53",
+          "team": "VfB Stuttgart",
+          "player": "Luca Jaquez",
+          "type": "Goal"
+        },
+        {
+          "minute": "62",
+          "team": "Eintracht Frankfurt",
+          "player": "Younes Ebnoutalib",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "angers-lens-2026-11-28",
+      "home": "Angers SCO",
+      "away": "RC Lens",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Stade Raymond Kopa",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 5,
+      "stats": {
+        "possession_home": 40,
+        "shots_home": 11,
+        "shots_on_target_home": 4,
+        "corners_home": 3,
+        "possession_away": 59,
+        "shots_away": 22,
+        "shots_on_target_away": 8,
+        "corners_away": 2,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "20",
+          "team": "Angers SCO",
+          "player": "Amine El Ouazzani",
+          "type": "Goal"
+        },
+        {
+          "minute": "43",
+          "team": "RC Lens",
+          "player": "Abdallah Sima",
+          "type": "Goal"
+        },
+        {
+          "minute": "48",
+          "team": "Angers SCO",
+          "player": "Amine El Ouazzani",
+          "type": "Goal"
+        },
+        {
+          "minute": "64",
+          "team": "RC Lens",
+          "player": "Abdallah Sima",
+          "type": "Goal"
+        },
+        {
+          "minute": "70",
+          "team": "RC Lens",
+          "player": "Abdallah Sima",
+          "type": "Goal"
+        },
+        {
+          "minute": "76",
+          "team": "RC Lens",
+          "player": "Abdallah Sima",
+          "type": "Goal"
+        },
+        {
+          "minute": "81",
+          "team": "RC Lens",
+          "player": "Abdallah Sima",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "le-havre-strasbourg-2026-11-28",
+      "home": "Le Havre AC",
+      "away": "RC Strasbourg Alsace",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Stade Océane",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 34,
+        "shots_home": 10,
+        "shots_on_target_home": 2,
+        "corners_home": 5,
+        "possession_away": 65,
+        "shots_away": 26,
+        "shots_on_target_away": 14,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "7",
+          "team": "RC Strasbourg Alsace",
+          "player": "Conrad Harder",
+          "type": "Goal"
+        },
+        {
+          "minute": "58",
+          "team": "RC Strasbourg Alsace",
+          "player": "Sebastian Nanasi",
+          "type": "Goal"
+        },
+        {
+          "minute": "88",
+          "team": "RC Strasbourg Alsace",
+          "player": "Samir El Mourabet",
+          "type": "Goal"
+        },
+        {
+          "minute": "90",
+          "team": "Le Havre AC",
+          "player": "Sota Nakamura",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "le-mans-lille-2026-11-28",
+      "home": "Le Mans FC",
+      "away": "Lille OSC",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Stade Marie-Marvingt",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 40,
+        "shots_home": 15,
+        "shots_on_target_home": 5,
+        "corners_home": 6,
+        "possession_away": 59,
+        "shots_away": 10,
+        "shots_on_target_away": 3,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "45+2",
+          "team": "Le Mans FC",
+          "player": "Louis Mafouta",
+          "type": "Goal"
+        },
+        {
+          "minute": "61",
+          "team": "Lille OSC",
+          "player": "Ayase Ueda",
+          "type": "Goal"
+        },
+        {
+          "minute": "88",
+          "team": "Le Mans FC",
+          "player": "Antoine Rabillard",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "nice-troyes-2026-11-28",
+      "home": "OGC Nice",
+      "away": "ESTAC Troyes",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Allianz Riviera",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 57,
+        "shots_home": 17,
+        "shots_on_target_home": 7,
+        "corners_home": 7,
+        "possession_away": 42,
+        "shots_away": 12,
+        "shots_on_target_away": 2,
+        "corners_away": 7,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "8",
+          "team": "OGC Nice",
+          "player": "Youssouf Ndayishimiye",
+          "type": "Goal"
+        },
+        {
+          "minute": "24",
+          "team": "ESTAC Troyes",
+          "player": "Mouhamed Diop",
+          "type": "Goal"
+        },
+        {
+          "minute": "36",
+          "team": "OGC Nice",
+          "player": "Elye Wahi",
+          "type": "Goal"
+        },
+        {
+          "minute": "65",
+          "team": "OGC Nice",
+          "player": "Elye Wahi",
+          "type": "Goal"
+        },
+        {
+          "minute": "69",
+          "team": "OGC Nice",
+          "player": "Elye Wahi",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "psg-lorient-2026-11-28",
+      "home": "Paris Saint-Germain",
+      "away": "FC Lorient",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-28",
+      "source": "ESPN (site.api.espn.com) — 28 November 2026",
+      "venue": "Parc des Princes",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 65,
+        "shots_home": 26,
+        "shots_on_target_home": 12,
+        "corners_home": 10,
+        "possession_away": 34,
+        "shots_away": 6,
+        "shots_on_target_away": 1,
+        "corners_away": 4,
+        "source": "ESPN (site.api.espn.com) — 28 November 2026"
+      },
+      "events": [
+        {
+          "minute": "32",
+          "team": "Paris Saint-Germain",
+          "player": "Senny Mayulu",
+          "type": "Goal"
+        },
+        {
+          "minute": "67",
+          "team": "Paris Saint-Germain",
+          "player": "Ousmane Dembélé",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-forest-chelsea-2026-11-27",
+      "home": "Nottingham Forest",
+      "away": "Chelsea",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-27",
+      "source": "ESPN (site.api.espn.com) — 27 November 2026",
+      "venue": "The City Ground",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 35,
+        "shots_home": 10,
+        "shots_on_target_home": 7,
+        "corners_home": 1,
+        "possession_away": 64,
+        "shots_away": 9,
+        "shots_on_target_away": 3,
+        "corners_away": 2,
+        "source": "ESPN (site.api.espn.com) — 27 November 2026"
+      },
+      "events": [
+        {
+          "minute": "5",
+          "team": "Nottingham Forest",
+          "player": "Igor Jesus",
+          "type": "Goal"
+        },
+        {
+          "minute": "51",
+          "team": "Nottingham Forest",
+          "player": "Morgan Gibbs-White",
+          "type": "Goal"
+        },
+        {
+          "minute": "54",
+          "team": "Chelsea",
+          "player": "Emmanuel Emegha",
+          "type": "Goal"
+        },
+        {
+          "minute": "72",
+          "team": "Nottingham Forest",
+          "player": "Morgan Gibbs-White",
+          "type": "Goal"
+        },
+        {
+          "minute": "89",
+          "team": "Chelsea",
+          "player": "Emmanuel Emegha",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "levante-racing-santander-2026-11-27",
+      "home": "Levante UD",
+      "away": "Racing Santander",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-27",
+      "source": "ESPN (site.api.espn.com) — 27 November 2026",
+      "venue": "Estadi Ciutat de València",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 56,
+        "shots_home": 23,
+        "shots_on_target_home": 3,
+        "corners_home": 9,
+        "possession_away": 43,
+        "shots_away": 15,
+        "shots_on_target_away": 8,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 27 November 2026"
+      },
+      "events": [
+        {
+          "minute": "42",
+          "team": "Levante UD",
+          "player": "Iván Romero",
+          "type": "Goal"
+        },
+        {
+          "minute": "66",
+          "team": "Racing Santander",
+          "player": "Pablo García",
+          "type": "Goal"
+        },
+        {
+          "minute": "81",
+          "team": "Racing Santander",
+          "player": "Yassir Zabiri",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+5",
+          "team": "Racing Santander",
+          "player": "Pablo García",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "venezia-bologna-2026-11-27",
+      "home": "Venezia FC",
+      "away": "Bologna FC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-27",
+      "source": "ESPN (site.api.espn.com) — 27 November 2026",
+      "venue": "Stadio Pier Luigi Penzo",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 49,
+        "shots_home": 14,
+        "shots_on_target_home": 5,
+        "corners_home": 3,
+        "possession_away": 50,
+        "shots_away": 13,
+        "shots_on_target_away": 6,
+        "corners_away": 6,
+        "source": "ESPN (site.api.espn.com) — 27 November 2026"
+      }
+    },
+    {
+      "id": "werder-bremen-borussia-monchengladbach-2026-11-27",
+      "home": "SV Werder Bremen",
+      "away": "Borussia Mönchengladbach",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-27",
+      "source": "ESPN (site.api.espn.com) — 27 November 2026",
+      "venue": "Weserstadion",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 59,
+        "shots_home": 20,
+        "shots_on_target_home": 8,
+        "corners_home": 7,
+        "possession_away": 40,
+        "shots_away": 20,
+        "shots_on_target_away": 6,
+        "corners_away": 4,
+        "source": "ESPN (site.api.espn.com) — 27 November 2026"
+      },
+      "events": [
+        {
+          "minute": "27",
+          "team": "Borussia Mönchengladbach",
+          "player": "Kevin Diks",
+          "type": "Goal"
+        },
+        {
+          "minute": "38",
+          "team": "SV Werder Bremen",
+          "player": "Eren Dinkci",
+          "type": "Goal"
+        },
+        {
+          "minute": "46",
+          "team": "Borussia Mönchengladbach",
+          "player": "Franck Honorat",
+          "type": "Goal"
+        },
+        {
+          "minute": "78",
+          "team": "Borussia Mönchengladbach",
+          "player": "Franck Honorat",
+          "type": "Goal"
+        },
+        {
+          "minute": "85",
+          "team": "SV Werder Bremen",
+          "player": "Eren Dinkci",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+2",
+          "team": "SV Werder Bremen",
+          "player": "Niclas Füllkrug",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "brest-paris-fc-2026-11-27",
+      "home": "Brest",
+      "away": "Paris FC",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-27",
+      "source": "ESPN (site.api.espn.com) — 27 November 2026",
+      "venue": "Stade Francis-Le Blé",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 33,
+        "shots_home": 17,
+        "shots_on_target_home": 3,
+        "corners_home": 3,
+        "possession_away": 66,
+        "shots_away": 18,
+        "shots_on_target_away": 8,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 27 November 2026"
+      },
+      "events": [
+        {
+          "minute": "21",
+          "team": "Brest",
+          "player": "Luc Zogbe",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "brentford-everton-2026-11-23",
+      "home": "Brentford",
+      "away": "Everton",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-23",
+      "source": "ESPN (site.api.espn.com) — 23 November 2026",
+      "venue": "Gtech Community Stadium",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 72,
+        "shots_home": 21,
+        "shots_on_target_home": 7,
+        "corners_home": 6,
+        "possession_away": 27,
+        "shots_away": 4,
+        "shots_on_target_away": 2,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 23 November 2026"
+      },
+      "events": [
+        {
+          "minute": "23",
+          "team": "Brentford",
+          "player": "Keane Lewis-Potter",
+          "type": "Goal"
+        },
+        {
+          "minute": "25",
+          "team": "Brentford",
+          "player": "Keane Lewis-Potter",
+          "type": "Goal"
+        },
+        {
+          "minute": "67",
+          "team": "Brentford",
+          "player": "Vitaly Janelt",
+          "type": "Goal"
+        },
+        {
+          "minute": "90",
+          "team": "Brentford",
+          "player": "Fábio Carvalho",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "levante-elche-cf-2026-11-23",
+      "home": "Levante UD",
+      "away": "Elche CF",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-23",
+      "source": "ESPN (site.api.espn.com) — 23 November 2026",
+      "venue": "Estadi Ciutat de València",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 50,
+        "shots_home": 18,
+        "shots_on_target_home": 2,
+        "corners_home": 5,
+        "possession_away": 49,
+        "shots_away": 4,
+        "shots_on_target_away": 2,
+        "corners_away": 1,
+        "source": "ESPN (site.api.espn.com) — 23 November 2026"
+      },
+      "events": [
+        {
+          "minute": "62",
+          "team": "Elche CF",
+          "player": "Roy Revivo",
+          "type": "Goal"
+        },
+        {
+          "minute": "88",
+          "team": "Levante UD",
+          "player": "Dani Requena",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "monza-fiorentina-2026-11-23",
+      "home": "AC Monza",
+      "away": "ACF Fiorentina",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-23",
+      "source": "ESPN (site.api.espn.com) — 23 November 2026",
+      "venue": "U-Power Stadium",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 44,
+        "shots_home": 13,
+        "shots_on_target_home": 5,
+        "corners_home": 3,
+        "possession_away": 55,
+        "shots_away": 17,
+        "shots_on_target_away": 8,
+        "corners_away": 7,
+        "source": "ESPN (site.api.espn.com) — 23 November 2026"
+      },
+      "events": [
+        {
+          "minute": "45",
+          "team": "AC Monza",
+          "player": "Gustavo Varela",
+          "type": "Goal"
+        },
+        {
+          "minute": "51",
+          "team": "AC Monza",
+          "player": "Gustavo Varela",
+          "type": "Goal"
+        },
+        {
+          "minute": "59",
+          "team": "AC Monza",
+          "player": "Jay Robinson",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "hull-city-brighton-2026-11-22",
+      "home": "Hull City",
+      "away": "Brighton & Hove Albion",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "The MKM Stadium",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 29,
+        "shots_home": 11,
+        "shots_on_target_home": 5,
+        "corners_home": 3,
+        "possession_away": 70,
+        "shots_away": 15,
+        "shots_on_target_away": 8,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "90+2",
+          "team": "Hull City",
+          "player": "Oliver McBurnie",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+5",
+          "team": "Hull City",
+          "player": "Oliver McBurnie",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-manchester-united-2026-11-22",
+      "home": "Liverpool",
+      "away": "Manchester United",
+      "league": "premier-league",
+      "league_name": "Premier League",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Anfield",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 63,
+        "shots_home": 28,
+        "shots_on_target_home": 11,
+        "corners_home": 15,
+        "possession_away": 36,
+        "shots_away": 10,
+        "shots_on_target_away": 3,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "10",
+          "team": "Liverpool",
+          "player": "Dominik Szoboszlai",
+          "type": "Goal"
+        },
+        {
+          "minute": "13",
+          "team": "Liverpool",
+          "player": "Florian Wirtz",
+          "type": "Goal"
+        },
+        {
+          "minute": "66",
+          "team": "Liverpool",
+          "player": "Rio Ngumoha",
+          "type": "Goal"
+        },
+        {
+          "minute": "82",
+          "team": "Liverpool",
+          "player": "Víctor Muñoz",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-villarreal-2026-11-22",
+      "home": "FC Barcelona",
+      "away": "Villarreal CF",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Spotify Camp Nou",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 69,
+        "shots_home": 30,
+        "shots_on_target_home": 9,
+        "corners_home": 10,
+        "possession_away": 30,
+        "shots_away": 4,
+        "shots_on_target_away": 2,
+        "corners_away": 0,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "5",
+          "team": "Villarreal CF",
+          "player": "Tajon Buchanan",
+          "type": "Goal"
+        },
+        {
+          "minute": "7",
+          "team": "Villarreal CF",
+          "player": "Tani Oluwaseyi",
+          "type": "Goal"
+        },
+        {
+          "minute": "57",
+          "team": "FC Barcelona",
+          "player": "Gerard Martín",
+          "type": "Goal"
+        },
+        {
+          "minute": "61",
+          "team": "FC Barcelona",
+          "player": "Fermín López",
+          "type": "Goal"
+        },
+        {
+          "minute": "67",
+          "team": "FC Barcelona",
+          "player": "Pau Navarro",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "racing-santander-real-sociedad-2026-11-22",
+      "home": "Racing Santander",
+      "away": "Real Sociedad",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "El Sardineros",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 37,
+        "shots_home": 12,
+        "shots_on_target_home": 8,
+        "corners_home": 7,
+        "possession_away": 62,
+        "shots_away": 31,
+        "shots_on_target_away": 7,
+        "corners_away": 14,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "6",
+          "team": "Racing Santander",
+          "player": "Yassir Zabiri",
+          "type": "Goal"
+        },
+        {
+          "minute": "8",
+          "team": "Racing Santander",
+          "player": "Yassir Zabiri",
+          "type": "Goal"
+        },
+        {
+          "minute": "45+1",
+          "team": "Real Sociedad",
+          "player": "Mikel Oyarzabal",
+          "type": "Goal"
+        },
+        {
+          "minute": "60",
+          "team": "Real Sociedad",
+          "player": "Gonçalo Guedes",
+          "type": "Goal"
+        },
+        {
+          "minute": "68",
+          "team": "Racing Santander",
+          "player": "Sergio Canales",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "osasuna-malaga-2026-11-22",
+      "home": "CA Osasuna",
+      "away": "Málaga CF",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "El Sadar",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 47,
+        "shots_home": 11,
+        "shots_on_target_home": 2,
+        "corners_home": 4,
+        "possession_away": 52,
+        "shots_away": 5,
+        "shots_on_target_away": 0,
+        "corners_away": 1,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "20",
+          "team": "CA Osasuna",
+          "player": "Ante Budimir",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "getafe-atletico-madrid-2026-11-22",
+      "home": "Getafe CF",
+      "away": "Atlético Madrid",
+      "league": "la-liga",
+      "league_name": "La Liga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Estadio Coliseum",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 31,
+        "shots_home": 11,
+        "shots_on_target_home": 1,
+        "corners_home": 2,
+        "possession_away": 68,
+        "shots_away": 20,
+        "shots_on_target_away": 10,
+        "corners_away": 7,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "10",
+          "team": "Atlético Madrid",
+          "player": "Álex Baena",
+          "type": "Goal"
+        },
+        {
+          "minute": "30",
+          "team": "Atlético Madrid",
+          "player": "Johnny Cardoso",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+2",
+          "team": "Atlético Madrid",
+          "player": "Alejandro Grimaldo",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "juventus-venezia-2026-11-22",
+      "home": "Juventus FC",
+      "away": "Venezia FC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Allianz Stadium",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 58,
+        "shots_home": 12,
+        "shots_on_target_home": 8,
+        "corners_home": 5,
+        "possession_away": 42,
+        "shots_away": 13,
+        "shots_on_target_away": 1,
+        "corners_away": 2,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "53",
+          "team": "Juventus FC",
+          "player": "Nick Woltemade",
+          "type": "Goal"
+        },
+        {
+          "minute": "59",
+          "team": "Juventus FC",
+          "player": "Teun Koopmeiners",
+          "type": "Goal"
+        },
+        {
+          "minute": "65",
+          "team": "Juventus FC",
+          "player": "Juan Cabal",
+          "type": "Goal"
+        },
+        {
+          "minute": "71",
+          "team": "Juventus FC",
+          "player": "Randal Kolo Muani",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "bologna-udinese-2026-11-22",
+      "home": "Bologna FC",
+      "away": "Udinese Calcio",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Renato Dall'Ara",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 51,
+        "shots_home": 18,
+        "shots_on_target_home": 4,
+        "corners_home": 8,
+        "possession_away": 48,
+        "shots_away": 11,
+        "shots_on_target_away": 3,
+        "corners_away": 4,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "43",
+          "team": "Bologna FC",
+          "player": "Nadir Zortea",
+          "type": "Goal"
+        },
+        {
+          "minute": "67",
+          "team": "Udinese Calcio",
+          "player": "Nicolò Zaniolo",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "sassuolo-genoa-2026-11-22",
+      "home": "US Sassuolo Calcio",
+      "away": "Genoa CFC",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Mapei Stadium",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 2,
+      "stats": {
+        "possession_home": 64,
+        "shots_home": 25,
+        "shots_on_target_home": 7,
+        "corners_home": 5,
+        "possession_away": 35,
+        "shots_away": 11,
+        "shots_on_target_away": 5,
+        "corners_away": 3,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "26",
+          "team": "Genoa CFC",
+          "player": "Milutin Osmajic",
+          "type": "Goal"
+        },
+        {
+          "minute": "38",
+          "team": "Genoa CFC",
+          "player": "Milutin Osmajic",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "ac-milan-frosinone-2026-11-22",
+      "home": "AC Milan",
+      "away": "Frosinone Calcio",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "San Siro",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 5,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 53,
+        "shots_home": 12,
+        "shots_on_target_home": 8,
+        "corners_home": 2,
+        "possession_away": 46,
+        "shots_away": 15,
+        "shots_on_target_away": 3,
+        "corners_away": 9,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "4",
+          "team": "AC Milan",
+          "player": "Gabriele Calvani",
+          "type": "Goal"
+        },
+        {
+          "minute": "19",
+          "team": "AC Milan",
+          "player": "Gonçalo Ramos",
+          "type": "Goal"
+        },
+        {
+          "minute": "25",
+          "team": "Frosinone Calcio",
+          "player": "Patrizio Masini",
+          "type": "Goal"
+        },
+        {
+          "minute": "48",
+          "team": "AC Milan",
+          "player": "Ardon Jashari",
+          "type": "Goal"
+        },
+        {
+          "minute": "60",
+          "team": "AC Milan",
+          "player": "Alphadjo Cissè",
+          "type": "Goal"
+        },
+        {
+          "minute": "68",
+          "team": "AC Milan",
+          "player": "Christian Pulisic",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "atalanta-inter-milan-2026-11-22",
+      "home": "Atalanta BC",
+      "away": "Inter Milan",
+      "league": "serie-a",
+      "league_name": "Serie A",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "New Balance Arena",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 4,
+      "stats": {
+        "possession_home": 40,
+        "shots_home": 15,
+        "shots_on_target_home": 10,
+        "corners_home": 5,
+        "possession_away": 59,
+        "shots_away": 16,
+        "shots_on_target_away": 6,
+        "corners_away": 6,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "16",
+          "team": "Inter Milan",
+          "player": "Pio Esposito",
+          "type": "Goal"
+        },
+        {
+          "minute": "32",
+          "team": "Inter Milan",
+          "player": "Pio Esposito",
+          "type": "Goal"
+        },
+        {
+          "minute": "35",
+          "team": "Atalanta BC",
+          "player": "Eljif Elmas",
+          "type": "Goal"
+        },
+        {
+          "minute": "52",
+          "team": "Inter Milan",
+          "player": "Pio Esposito",
+          "type": "Goal"
+        },
+        {
+          "minute": "72",
+          "team": "Atalanta BC",
+          "player": "Charles De Ketelaere",
+          "type": "Goal"
+        },
+        {
+          "minute": "76",
+          "team": "Inter Milan",
+          "player": "Petar Sucic",
+          "type": "Goal"
+        },
+        {
+          "minute": "80",
+          "team": "Atalanta BC",
+          "player": "Charles De Ketelaere",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+1",
+          "team": "Atalanta BC",
+          "player": "Franck Kessié",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "augsburg-mainz-2026-11-22",
+      "home": "FC Augsburg",
+      "away": "1. FSV Mainz 05",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "WWK Arena",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 49,
+        "shots_home": 22,
+        "shots_on_target_home": 9,
+        "corners_home": 6,
+        "possession_away": 50,
+        "shots_away": 7,
+        "shots_on_target_away": 4,
+        "corners_away": 0,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "19",
+          "team": "FC Augsburg",
+          "player": "Michael Gregoritsch",
+          "type": "Goal"
+        },
+        {
+          "minute": "36",
+          "team": "FC Augsburg",
+          "player": "Juma Bah",
+          "type": "Goal"
+        },
+        {
+          "minute": "48",
+          "team": "FC Augsburg",
+          "player": "Michael Gregoritsch",
+          "type": "Goal"
+        },
+        {
+          "minute": "51",
+          "team": "1. FSV Mainz 05",
+          "player": "Ransford-Yeboah Königsdörffer",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "werder-bremen-hamburg-2026-11-22",
+      "home": "SV Werder Bremen",
+      "away": "Hamburger SV",
+      "league": "bundesliga",
+      "league_name": "Bundesliga",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Weserstadion",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 53,
+        "shots_home": 18,
+        "shots_on_target_home": 7,
+        "corners_home": 1,
+        "possession_away": 46,
+        "shots_away": 17,
+        "shots_on_target_away": 2,
+        "corners_away": 8,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "55",
+          "team": "SV Werder Bremen",
+          "player": "Marco Friedl",
+          "type": "Goal"
+        },
+        {
+          "minute": "66",
+          "team": "SV Werder Bremen",
+          "player": "Justin Njinmah",
+          "type": "Goal"
+        },
+        {
+          "minute": "70",
+          "team": "SV Werder Bremen",
+          "player": "Justin Njinmah",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+2",
+          "team": "SV Werder Bremen",
+          "player": "Niclas Füllkrug",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "paris-fc-angers-2026-11-22",
+      "home": "Paris FC",
+      "away": "Angers SCO",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Stade Jean Bouin",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "stats": {
+        "possession_home": 64,
+        "shots_home": 18,
+        "shots_on_target_home": 9,
+        "corners_home": 10,
+        "possession_away": 35,
+        "shots_away": 9,
+        "shots_on_target_away": 1,
+        "corners_away": 2,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "47",
+          "team": "Paris FC",
+          "player": "Zabi Gueu",
+          "type": "Goal"
+        },
+        {
+          "minute": "55",
+          "team": "Paris FC",
+          "player": "Luca Koleosho",
+          "type": "Goal"
+        },
+        {
+          "minute": "65",
+          "team": "Paris FC",
+          "player": "Maxime López",
+          "type": "Goal"
+        },
+        {
+          "minute": "72",
+          "team": "Paris FC",
+          "player": "Diego Coppola",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "lorient-rennes-2026-11-22",
+      "home": "FC Lorient",
+      "away": "Stade Rennais",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Stade du Moustoir - Yves Allainmat",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "possession_home": 50,
+        "shots_home": 12,
+        "shots_on_target_home": 3,
+        "corners_home": 7,
+        "possession_away": 49,
+        "shots_away": 13,
+        "shots_on_target_away": 3,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "27",
+          "team": "Stade Rennais",
+          "player": "Boulaye Dia",
+          "type": "Goal"
+        },
+        {
+          "minute": "45",
+          "team": "FC Lorient",
+          "player": "Montassar Talbi",
+          "type": "Goal"
+        }
+      ]
+    },
+    {
+      "id": "marseille-le-mans-2026-11-22",
+      "home": "Olympique de Marseille",
+      "away": "Le Mans FC",
+      "league": "ligue-1",
+      "league_name": "Ligue 1",
+      "date": "2026-11-22",
+      "source": "ESPN (site.api.espn.com) — 22 November 2026",
+      "venue": "Stade Vélodrome",
+      "channel": "beIN Sports",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 3,
+      "stats": {
+        "possession_home": 55,
+        "shots_home": 11,
+        "shots_on_target_home": 5,
+        "corners_home": 2,
+        "possession_away": 44,
+        "shots_away": 18,
+        "shots_on_target_away": 9,
+        "corners_away": 5,
+        "source": "ESPN (site.api.espn.com) — 22 November 2026"
+      },
+      "events": [
+        {
+          "minute": "33",
+          "team": "Olympique de Marseille",
+          "player": "Amine Gouiri",
+          "type": "Goal"
+        },
+        {
+          "minute": "40",
+          "team": "Olympique de Marseille",
+          "player": "Igor Paixão",
+          "type": "Goal"
+        },
+        {
+          "minute": "70",
+          "team": "Le Mans FC",
+          "player": "Louis Mafouta",
+          "type": "Goal"
+        },
+        {
+          "minute": "84",
+          "team": "Le Mans FC",
+          "player": "Erwan Colas",
+          "type": "Goal"
+        },
+        {
+          "minute": "90+5",
+          "team": "Le Mans FC",
+          "player": "Jean Vercruysse",
+          "type": "Goal"
+        }
+      ]
+    },
     {
       "id": "manchester-city-fulham-2026-11-21",
       "home": "Manchester City",
@@ -1323,1511 +3757,6 @@
           "minute": "89",
           "team": "RB Leipzig",
           "player": "Ridle Baku",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "bayer-leverkusen-paderborn-2026-11-21",
-      "home": "Bayer 04 Leverkusen",
-      "away": "SC Paderborn 07",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "BayArena",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 4,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 63,
-        "shots_home": 20,
-        "shots_on_target_home": 10,
-        "corners_home": 8,
-        "possession_away": 36,
-        "shots_away": 8,
-        "shots_on_target_away": 1,
-        "corners_away": 3,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "14",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Afonso Moreira",
-          "type": "Goal"
-        },
-        {
-          "minute": "47",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Afonso Moreira",
-          "type": "Goal"
-        },
-        {
-          "minute": "51",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Patrik Schick",
-          "type": "Goal"
-        },
-        {
-          "minute": "59",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Ezequiel Fernández",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "borussia-monchengladbach-borussia-dortmund-2026-11-21",
-      "home": "Borussia Mönchengladbach",
-      "away": "Borussia Dortmund",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "BORUSSIA-PARK",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 42,
-        "shots_home": 9,
-        "shots_on_target_home": 2,
-        "corners_home": 7,
-        "possession_away": 57,
-        "shots_away": 15,
-        "shots_on_target_away": 5,
-        "corners_away": 7,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "80",
-          "team": "Borussia Dortmund",
-          "player": "Felix Nmecha",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "eintracht-frankfurt-hoffenheim-2026-11-21",
-      "home": "Eintracht Frankfurt",
-      "away": "TSG Hoffenheim",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Deutsche Bank Park",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 41,
-        "shots_home": 21,
-        "shots_on_target_home": 6,
-        "corners_home": 9,
-        "possession_away": 58,
-        "shots_away": 16,
-        "shots_on_target_away": 4,
-        "corners_away": 5,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "25",
-          "team": "Eintracht Frankfurt",
-          "player": "Jonathan Burkardt",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "elversberg-freiburg-2026-11-21",
-      "home": "SV Elversberg",
-      "away": "SC Freiburg",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "URSAPHARM-Arena an der Kaiserlinde",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 57,
-        "shots_home": 10,
-        "shots_on_target_home": 2,
-        "corners_home": 5,
-        "possession_away": 42,
-        "shots_away": 9,
-        "shots_on_target_away": 1,
-        "corners_away": 3,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "68",
-          "team": "SC Freiburg",
-          "player": "Igor Matanovic",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "schalke-04-stuttgart-2026-11-21",
-      "home": "FC Schalke 04",
-      "away": "VfB Stuttgart",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Veltins Arena",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 43,
-        "shots_home": 21,
-        "shots_on_target_home": 7,
-        "corners_home": 4,
-        "possession_away": 56,
-        "shots_away": 15,
-        "shots_on_target_away": 4,
-        "corners_away": 5,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      }
-    },
-    {
-      "id": "nice-psg-2026-11-21",
-      "home": "OGC Nice",
-      "away": "Paris Saint-Germain",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Allianz Riviera",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 3,
-      "stats": {
-        "possession_home": 36,
-        "shots_home": 4,
-        "shots_on_target_home": 3,
-        "corners_home": 1,
-        "possession_away": 63,
-        "shots_away": 14,
-        "shots_on_target_away": 5,
-        "corners_away": 5,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "8",
-          "team": "OGC Nice",
-          "player": "Mohamed Amoura",
-          "type": "Goal"
-        },
-        {
-          "minute": "31",
-          "team": "Paris Saint-Germain",
-          "player": "Senny Mayulu",
-          "type": "Goal"
-        },
-        {
-          "minute": "32",
-          "team": "Paris Saint-Germain",
-          "player": "Désiré Doué",
-          "type": "Goal"
-        },
-        {
-          "minute": "85",
-          "team": "Paris Saint-Germain",
-          "player": "Ferran Torres",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+5",
-          "team": "OGC Nice",
-          "player": "Ali Abdi",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "monaco-auxerre-2026-11-21",
-      "home": "AS Monaco",
-      "away": "AJ Auxerre",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Stade Louis II",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 65,
-        "shots_home": 15,
-        "shots_on_target_home": 4,
-        "corners_home": 3,
-        "possession_away": 34,
-        "shots_away": 6,
-        "shots_on_target_away": 2,
-        "corners_away": 0,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "29",
-          "team": "AJ Auxerre",
-          "player": "Romain Faivre",
-          "type": "Goal"
-        },
-        {
-          "minute": "82",
-          "team": "AS Monaco",
-          "player": "Edan Diop",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "lens-toulouse-2026-11-21",
-      "home": "RC Lens",
-      "away": "Toulouse FC",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Stade Bollaert-Delelis",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 59,
-        "shots_home": 22,
-        "shots_on_target_home": 8,
-        "corners_home": 9,
-        "possession_away": 40,
-        "shots_away": 9,
-        "shots_on_target_away": 5,
-        "corners_away": 5,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "39",
-          "team": "Toulouse FC",
-          "player": "Jacen Russell-Rowe",
-          "type": "Goal"
-        },
-        {
-          "minute": "47",
-          "team": "RC Lens",
-          "player": "Michaël Cuisance",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "lille-lyon-2026-11-21",
-      "home": "Lille OSC",
-      "away": "Olympique Lyonnais",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Decathlon Arena - Stade Pierre-Mauroy",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 48,
-        "shots_home": 14,
-        "shots_on_target_home": 5,
-        "corners_home": 7,
-        "possession_away": 51,
-        "shots_away": 9,
-        "shots_on_target_away": 6,
-        "corners_away": 7,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "40",
-          "team": "Olympique Lyonnais",
-          "player": "Mads Bidstrup",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "strasbourg-brest-2026-11-21",
-      "home": "RC Strasbourg Alsace",
-      "away": "Brest",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-21",
-      "source": "ESPN (site.api.espn.com) — 21 November 2026",
-      "venue": "Stade de la Meinau",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 68,
-        "shots_home": 15,
-        "shots_on_target_home": 5,
-        "corners_home": 8,
-        "possession_away": 31,
-        "shots_away": 16,
-        "shots_on_target_away": 2,
-        "corners_away": 1,
-        "source": "ESPN (site.api.espn.com) — 21 November 2026"
-      },
-      "events": [
-        {
-          "minute": "22",
-          "team": "Brest",
-          "player": "Noah Edjouma",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "athletic-bilbao-espanyol-2026-11-20",
-      "home": "Athletic Bilbao",
-      "away": "RCD Espanyol",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-20",
-      "source": "ESPN (site.api.espn.com) — 20 November 2026",
-      "venue": "San Mamés",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 57,
-        "shots_home": 17,
-        "shots_on_target_home": 6,
-        "corners_home": 9,
-        "possession_away": 42,
-        "shots_away": 6,
-        "shots_on_target_away": 3,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 20 November 2026"
-      },
-      "events": [
-        {
-          "minute": "66",
-          "team": "RCD Espanyol",
-          "player": "Roberto Fernández",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "bayern-munich-koln-2026-11-20",
-      "home": "FC Bayern Munich",
-      "away": "1. FC Köln",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-20",
-      "source": "ESPN (site.api.espn.com) — 20 November 2026",
-      "venue": "Allianz Arena",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 71,
-        "shots_home": 17,
-        "shots_on_target_home": 1,
-        "corners_home": 5,
-        "possession_away": 28,
-        "shots_away": 7,
-        "shots_on_target_away": 4,
-        "corners_away": 0,
-        "source": "ESPN (site.api.espn.com) — 20 November 2026"
-      },
-      "events": [
-        {
-          "minute": "12",
-          "team": "1. FC Köln",
-          "player": "Mikey Moore",
-          "type": "Goal"
-        },
-        {
-          "minute": "37",
-          "team": "FC Bayern Munich",
-          "player": "Nathaniel Brown",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "troyes-le-havre-2026-11-20",
-      "home": "ESTAC Troyes",
-      "away": "Le Havre AC",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-20",
-      "source": "ESPN (site.api.espn.com) — 20 November 2026",
-      "venue": "Stade de l'Aube",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 3,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 46,
-        "shots_home": 19,
-        "shots_on_target_home": 7,
-        "corners_home": 7,
-        "possession_away": 53,
-        "shots_away": 7,
-        "shots_on_target_away": 3,
-        "corners_away": 0,
-        "source": "ESPN (site.api.espn.com) — 20 November 2026"
-      },
-      "events": [
-        {
-          "minute": "3",
-          "team": "Le Havre AC",
-          "player": "Josh Maja",
-          "type": "Goal"
-        },
-        {
-          "minute": "19",
-          "team": "ESTAC Troyes",
-          "player": "Antoine Mille",
-          "type": "Goal"
-        },
-        {
-          "minute": "69",
-          "team": "ESTAC Troyes",
-          "player": "Antoine Mille",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+8",
-          "team": "ESTAC Troyes",
-          "player": "Renaud Ripart",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "brighton-brentford-2026-11-08",
-      "home": "Brighton & Hove Albion",
-      "away": "Brentford",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "American Express Stadium",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 75,
-        "shots_home": 20,
-        "shots_on_target_home": 6,
-        "corners_home": 7,
-        "possession_away": 24,
-        "shots_away": 5,
-        "shots_on_target_away": 0,
-        "corners_away": 3,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "15",
-          "team": "Brighton & Hove Albion",
-          "player": "Diego Gómez",
-          "type": "Goal"
-        },
-        {
-          "minute": "42",
-          "team": "Brighton & Hove Albion",
-          "player": "Pascal Gross",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "crystal-palace-liverpool-2026-11-08",
-      "home": "Crystal Palace",
-      "away": "Liverpool",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Selhurst Park",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 3,
-      "stats": {
-        "possession_home": 53,
-        "shots_home": 19,
-        "shots_on_target_home": 7,
-        "corners_home": 4,
-        "possession_away": 46,
-        "shots_away": 20,
-        "shots_on_target_away": 8,
-        "corners_away": 7,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "40",
-          "team": "Liverpool",
-          "player": "Alexis Mac Allister",
-          "type": "Goal"
-        },
-        {
-          "minute": "54",
-          "team": "Liverpool",
-          "player": "Florian Wirtz",
-          "type": "Goal"
-        },
-        {
-          "minute": "89",
-          "team": "Liverpool",
-          "player": "Alexander Isak",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+5",
-          "team": "Crystal Palace",
-          "player": "Eddie Nketiah",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "ipswich-town-bournemouth-2026-11-08",
-      "home": "Ipswich Town",
-      "away": "Bournemouth",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Portman Road",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 55,
-        "shots_home": 10,
-        "shots_on_target_home": 2,
-        "corners_home": 2,
-        "possession_away": 44,
-        "shots_away": 15,
-        "shots_on_target_away": 4,
-        "corners_away": 7,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "5",
-          "team": "Bournemouth",
-          "player": "Evanilson",
-          "type": "Goal"
-        },
-        {
-          "minute": "46",
-          "team": "Bournemouth",
-          "player": "Leif Davis",
-          "type": "Goal"
-        },
-        {
-          "minute": "73",
-          "team": "Ipswich Town",
-          "player": "Jack Clarke",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "sunderland-chelsea-2026-11-08",
-      "home": "Sunderland",
-      "away": "Chelsea",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stadium of Light",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 31,
-        "shots_home": 9,
-        "shots_on_target_home": 2,
-        "corners_home": 2,
-        "possession_away": 68,
-        "shots_away": 10,
-        "shots_on_target_away": 4,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "36",
-          "team": "Sunderland",
-          "player": "Enzo Le Fée",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "manchester-united-aston-villa-2026-11-08",
-      "home": "Manchester United",
-      "away": "Aston Villa",
-      "league": "premier-league",
-      "league_name": "Premier League",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Old Trafford",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 4,
-      "away_goals": 4,
-      "stats": {
-        "possession_home": 55,
-        "shots_home": 26,
-        "shots_on_target_home": 9,
-        "corners_home": 8,
-        "possession_away": 44,
-        "shots_away": 12,
-        "shots_on_target_away": 6,
-        "corners_away": 1,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "1",
-          "team": "Aston Villa",
-          "player": "Alysson",
-          "type": "Goal"
-        },
-        {
-          "minute": "4",
-          "team": "Aston Villa",
-          "player": "Nicolas Jackson",
-          "type": "Goal"
-        },
-        {
-          "minute": "16",
-          "team": "Manchester United",
-          "player": "Bruno Fernandes",
-          "type": "Goal"
-        },
-        {
-          "minute": "44",
-          "team": "Manchester United",
-          "player": "Youri Tielemans",
-          "type": "Goal"
-        },
-        {
-          "minute": "48",
-          "team": "Aston Villa",
-          "player": "John McGinn",
-          "type": "Goal"
-        },
-        {
-          "minute": "53",
-          "team": "Aston Villa",
-          "player": "Leon Goretzka",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+2",
-          "team": "Manchester United",
-          "player": "Joshua Zirkzee",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+6",
-          "team": "Manchester United",
-          "player": "Patrick Dorgu",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "elche-cf-real-betis-2026-11-08",
-      "home": "Elche CF",
-      "away": "Real Betis",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Estadio Martínez Valero",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 47,
-        "shots_home": 13,
-        "shots_on_target_home": 1,
-        "corners_home": 9,
-        "possession_away": 52,
-        "shots_away": 18,
-        "shots_on_target_away": 9,
-        "corners_away": 8,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "81",
-          "team": "Real Betis",
-          "player": "Rodrigo Riquelme",
-          "type": "Goal"
-        },
-        {
-          "minute": "89",
-          "team": "Real Betis",
-          "player": "Marc Bartra",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "real-sociedad-rayo-vallecano-2026-11-08",
-      "home": "Real Sociedad",
-      "away": "Rayo Vallecano",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Reale Arena",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 50,
-        "shots_home": 17,
-        "shots_on_target_home": 3,
-        "corners_home": 7,
-        "possession_away": 49,
-        "shots_away": 11,
-        "shots_on_target_away": 3,
-        "corners_away": 6,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "67",
-          "team": "Real Sociedad",
-          "player": "Orri Óskarsson",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "celta-vigo-levante-2026-11-08",
-      "home": "Celta Vigo",
-      "away": "Levante UD",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Balaidos",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 58,
-        "shots_home": 23,
-        "shots_on_target_home": 8,
-        "corners_home": 6,
-        "possession_away": 41,
-        "shots_away": 6,
-        "shots_on_target_away": 0,
-        "corners_away": 1,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      }
-    },
-    {
-      "id": "villarreal-getafe-2026-11-08",
-      "home": "Villarreal CF",
-      "away": "Getafe CF",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Estadio de la Cerámica",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 72,
-        "shots_home": 22,
-        "shots_on_target_home": 7,
-        "corners_home": 9,
-        "possession_away": 27,
-        "shots_away": 9,
-        "shots_on_target_away": 1,
-        "corners_away": 4,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "80",
-          "team": "Villarreal CF",
-          "player": "Tajon Buchanan",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+1",
-          "team": "Villarreal CF",
-          "player": "Carlos Romero",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "atletico-madrid-barcelona-2026-11-08",
-      "home": "Atlético Madrid",
-      "away": "FC Barcelona",
-      "league": "la-liga",
-      "league_name": "La Liga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Riyadh Air Metropolitano",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 37,
-        "shots_home": 9,
-        "shots_on_target_home": 4,
-        "corners_home": 4,
-        "possession_away": 63,
-        "shots_away": 19,
-        "shots_on_target_away": 4,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "10",
-          "team": "Atlético Madrid",
-          "player": "Giuliano Simeone",
-          "type": "Goal"
-        },
-        {
-          "minute": "45",
-          "team": "FC Barcelona",
-          "player": "Fermín López",
-          "type": "Goal"
-        },
-        {
-          "minute": "66",
-          "team": "FC Barcelona",
-          "player": "Fermín López",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "napoli-lazio-2026-11-08",
-      "home": "SSC Napoli",
-      "away": "SS Lazio",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stadio Diego Armando Maradona",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 49,
-        "shots_home": 15,
-        "shots_on_target_home": 6,
-        "corners_home": 6,
-        "possession_away": 51,
-        "shots_away": 15,
-        "shots_on_target_away": 6,
-        "corners_away": 6,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "28",
-          "team": "SS Lazio",
-          "player": "Davide Frattesi",
-          "type": "Goal"
-        },
-        {
-          "minute": "48",
-          "team": "SSC Napoli",
-          "player": "Alfonso Pedraza",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "genoa-ac-milan-2026-11-08",
-      "home": "Genoa CFC",
-      "away": "AC Milan",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stadio Luigi Ferraris",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 37,
-        "shots_home": 17,
-        "shots_on_target_home": 5,
-        "corners_home": 3,
-        "possession_away": 62,
-        "shots_away": 6,
-        "shots_on_target_away": 2,
-        "corners_away": 0,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "13",
-          "team": "AC Milan",
-          "player": "Alphadjo Cissè",
-          "type": "Goal"
-        },
-        {
-          "minute": "19",
-          "team": "AC Milan",
-          "player": "Christian Pulisic",
-          "type": "Goal"
-        },
-        {
-          "minute": "88",
-          "team": "Genoa CFC",
-          "player": "Mikael Ellertsson",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "monza-atalanta-2026-11-08",
-      "home": "AC Monza",
-      "away": "Atalanta BC",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "U-Power Stadium",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 48,
-        "shots_home": 22,
-        "shots_on_target_home": 7,
-        "corners_home": 7,
-        "possession_away": 51,
-        "shots_away": 13,
-        "shots_on_target_away": 7,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "49",
-          "team": "Atalanta BC",
-          "player": "Nikola Krstovic",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "inter-milan-como-2026-11-08",
-      "home": "Inter Milan",
-      "away": "Como 1907",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "San Siro",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 43,
-        "shots_home": 14,
-        "shots_on_target_home": 4,
-        "corners_home": 4,
-        "possession_away": 57,
-        "shots_away": 5,
-        "shots_on_target_away": 1,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "12",
-          "team": "Inter Milan",
-          "player": "Pio Esposito",
-          "type": "Goal"
-        },
-        {
-          "minute": "19",
-          "team": "Inter Milan",
-          "player": "Marcus Thuram",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "fiorentina-juventus-2026-11-08",
-      "home": "ACF Fiorentina",
-      "away": "Juventus FC",
-      "league": "serie-a",
-      "league_name": "Serie A",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stadio Artemio Franchi",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 41,
-        "shots_home": 22,
-        "shots_on_target_home": 6,
-        "corners_home": 5,
-        "possession_away": 58,
-        "shots_away": 18,
-        "shots_on_target_away": 6,
-        "corners_away": 12,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "4",
-          "team": "ACF Fiorentina",
-          "player": "Mateo Pellegrino",
-          "type": "Goal"
-        },
-        {
-          "minute": "32",
-          "team": "Juventus FC",
-          "player": "Nick Woltemade",
-          "type": "Goal"
-        },
-        {
-          "minute": "54",
-          "team": "ACF Fiorentina",
-          "player": "Alieu Njie",
-          "type": "Goal"
-        },
-        {
-          "minute": "66",
-          "team": "Juventus FC",
-          "player": "Bremer",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "koln-bayer-leverkusen-2026-11-08",
-      "home": "1. FC Köln",
-      "away": "Bayer 04 Leverkusen",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "RheinEnergieStadion",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 38,
-        "shots_home": 12,
-        "shots_on_target_home": 6,
-        "corners_home": 2,
-        "possession_away": 61,
-        "shots_away": 14,
-        "shots_on_target_away": 8,
-        "corners_away": 6,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "7",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Aleix García",
-          "type": "Goal"
-        },
-        {
-          "minute": "85",
-          "team": "Bayer 04 Leverkusen",
-          "player": "Patrik Schick",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+2",
-          "team": "1. FC Köln",
-          "player": "Said El Mala",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "freiburg-union-berlin-2026-11-08",
-      "home": "SC Freiburg",
-      "away": "1. FC Union Berlin",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Europa-Park Stadion",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 59,
-        "shots_home": 20,
-        "shots_on_target_home": 9,
-        "corners_home": 5,
-        "possession_away": 40,
-        "shots_away": 4,
-        "shots_on_target_away": 0,
-        "corners_away": 1,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "55",
-          "team": "SC Freiburg",
-          "player": "Rani Khedira",
-          "type": "Goal"
-        },
-        {
-          "minute": "67",
-          "team": "SC Freiburg",
-          "player": "Yuito Suzuki",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "hoffenheim-schalke-04-2026-11-08",
-      "home": "TSG Hoffenheim",
-      "away": "FC Schalke 04",
-      "league": "bundesliga",
-      "league_name": "Bundesliga",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "PreZero Arena",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 48,
-        "shots_home": 15,
-        "shots_on_target_home": 7,
-        "corners_home": 6,
-        "possession_away": 51,
-        "shots_away": 23,
-        "shots_on_target_away": 6,
-        "corners_away": 4,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "10",
-          "team": "TSG Hoffenheim",
-          "player": "Fisnik Asllani",
-          "type": "Goal"
-        },
-        {
-          "minute": "26",
-          "team": "TSG Hoffenheim",
-          "player": "Tim Lemperle",
-          "type": "Goal"
-        },
-        {
-          "minute": "81",
-          "team": "FC Schalke 04",
-          "player": "Junior Adamu",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "rennes-lille-2026-11-08",
-      "home": "Stade Rennais",
-      "away": "Lille OSC",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Roazhon Park",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 55,
-        "shots_home": 15,
-        "shots_on_target_home": 2,
-        "corners_home": 7,
-        "possession_away": 44,
-        "shots_away": 8,
-        "shots_on_target_away": 3,
-        "corners_away": 2,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "24",
-          "team": "Lille OSC",
-          "player": "Soriba Diaoune",
-          "type": "Goal"
-        },
-        {
-          "minute": "31",
-          "team": "Stade Rennais",
-          "player": "Boulaye Dia",
-          "type": "Goal"
-        },
-        {
-          "minute": "68",
-          "team": "Lille OSC",
-          "player": "Nathan Ngoy",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "angers-nice-2026-11-08",
-      "home": "Angers SCO",
-      "away": "OGC Nice",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stade Raymond Kopa",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 51,
-        "shots_home": 12,
-        "shots_on_target_home": 4,
-        "corners_home": 6,
-        "possession_away": 48,
-        "shots_away": 16,
-        "shots_on_target_away": 8,
-        "corners_away": 4,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "2",
-          "team": "OGC Nice",
-          "player": "Sofiane Diop",
-          "type": "Goal"
-        },
-        {
-          "minute": "78",
-          "team": "OGC Nice",
-          "player": "Jonathan Clauss",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "brest-lyon-2026-11-08",
-      "home": "Brest",
-      "away": "Olympique Lyonnais",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stade Francis-Le Blé",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 2,
-      "away_goals": 0,
-      "stats": {
-        "possession_home": 31,
-        "shots_home": 13,
-        "shots_on_target_home": 6,
-        "corners_home": 1,
-        "possession_away": 68,
-        "shots_away": 10,
-        "shots_on_target_away": 2,
-        "corners_away": 8,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "22",
-          "team": "Brest",
-          "player": "Noah Edjouma",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+4",
-          "team": "Brest",
-          "player": "Ludovic Ajorque",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "le-havre-lorient-2026-11-08",
-      "home": "Le Havre AC",
-      "away": "FC Lorient",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stade Océane",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 0,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 53,
-        "shots_home": 21,
-        "shots_on_target_home": 5,
-        "corners_home": 5,
-        "possession_away": 46,
-        "shots_away": 7,
-        "shots_on_target_away": 3,
-        "corners_away": 0,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "18",
-          "team": "FC Lorient",
-          "player": "Isaak Touré",
-          "type": "Goal"
-        },
-        {
-          "minute": "90+5",
-          "team": "FC Lorient",
-          "player": "Jean-Victor Makengo",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "le-mans-monaco-2026-11-08",
-      "home": "Le Mans FC",
-      "away": "AS Monaco",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stade Marie-Marvingt",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 1,
-      "stats": {
-        "possession_home": 48,
-        "shots_home": 19,
-        "shots_on_target_home": 5,
-        "corners_home": 8,
-        "possession_away": 51,
-        "shots_away": 5,
-        "shots_on_target_away": 3,
-        "corners_away": 7,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "40",
-          "team": "AS Monaco",
-          "player": "Mamadou Coulibaly",
-          "type": "Goal"
-        },
-        {
-          "minute": "90",
-          "team": "Le Mans FC",
-          "player": "Erwan Colas",
-          "type": "Goal"
-        }
-      ]
-    },
-    {
-      "id": "lens-marseille-2026-11-08",
-      "home": "RC Lens",
-      "away": "Olympique de Marseille",
-      "league": "ligue-1",
-      "league_name": "Ligue 1",
-      "date": "2026-11-08",
-      "source": "ESPN (site.api.espn.com) — 8 November 2026",
-      "venue": "Stade Bollaert-Delelis",
-      "channel": "beIN Sports",
-      "status": "finished",
-      "home_goals": 1,
-      "away_goals": 2,
-      "stats": {
-        "possession_home": 41,
-        "shots_home": 13,
-        "shots_on_target_home": 6,
-        "corners_home": 4,
-        "possession_away": 58,
-        "shots_away": 16,
-        "shots_on_target_away": 5,
-        "corners_away": 6,
-        "source": "ESPN (site.api.espn.com) — 8 November 2026"
-      },
-      "events": [
-        {
-          "minute": "2",
-          "team": "Olympique de Marseille",
-          "player": "Amine Gouiri",
-          "type": "Goal"
-        },
-        {
-          "minute": "20",
-          "team": "RC Lens",
-          "player": "Florian Thauvin",
-          "type": "Goal"
-        },
-        {
-          "minute": "82",
-          "team": "Olympique de Marseille",
-          "player": "Keyliane Abdallah",
           "type": "Goal"
         }
       ]
