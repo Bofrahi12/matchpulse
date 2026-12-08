@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "leagues": [
     {
       "id": "premier-league",
@@ -7,256 +7,266 @@
       "short": "Premier League",
       "country": "England",
       "season": "2026-27",
-      "round": "Matchweek 13",
-      "next_round": "Matchweek 14 — 2–6 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Wednesday 2 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 14",
+      "next_round": "Matchweek 15 — 12–12 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
           "team": "Arsenal",
-          "p": 12,
+          "p": 14,
           "w": 9,
-          "d": 2,
+          "d": 4,
           "l": 1,
-          "gf": 19,
-          "ga": 9,
+          "gf": 21,
+          "ga": 11,
           "gd": 10,
-          "pts": 29
+          "pts": 31
         },
         {
           "pos": 2,
           "team": "Manchester City",
-          "p": 12,
-          "w": 7,
-          "d": 2,
+          "p": 14,
+          "w": 8,
+          "d": 3,
           "l": 3,
-          "gf": 24,
-          "ga": 16,
-          "gd": 8,
-          "pts": 23
+          "gf": 27,
+          "ga": 17,
+          "gd": 10,
+          "pts": 27
         },
         {
           "pos": 3,
-          "team": "Brighton & Hove Albion",
-          "p": 12,
+          "team": "Liverpool",
+          "p": 14,
           "w": 7,
-          "d": 1,
+          "d": 4,
+          "l": 3,
+          "gf": 21,
+          "ga": 15,
+          "gd": 6,
+          "pts": 25
+        },
+        {
+          "pos": 4,
+          "team": "Brighton & Hove Albion",
+          "p": 14,
+          "w": 7,
+          "d": 3,
           "l": 4,
           "gf": 26,
           "ga": 10,
           "gd": 16,
-          "pts": 22
-        },
-        {
-          "pos": 4,
-          "team": "Liverpool",
-          "p": 12,
-          "w": 6,
-          "d": 4,
-          "l": 2,
-          "gf": 19,
-          "ga": 11,
-          "gd": 8,
-          "pts": 22
+          "pts": 24
         },
         {
           "pos": 5,
-          "team": "Bournemouth",
-          "p": 12,
+          "team": "Leeds United",
+          "p": 14,
           "w": 6,
-          "d": 3,
+          "d": 5,
           "l": 3,
-          "gf": 20,
-          "ga": 15,
-          "gd": 5,
-          "pts": 21
+          "gf": 19,
+          "ga": 12,
+          "gd": 7,
+          "pts": 23
         },
         {
           "pos": 6,
           "team": "Brentford",
-          "p": 12,
+          "p": 14,
           "w": 5,
-          "d": 5,
+          "d": 7,
           "l": 2,
-          "gf": 24,
-          "ga": 11,
+          "gf": 26,
+          "ga": 13,
           "gd": 13,
-          "pts": 20
+          "pts": 22
         },
         {
           "pos": 7,
-          "team": "Leeds United",
-          "p": 12,
-          "w": 5,
-          "d": 5,
-          "l": 2,
-          "gf": 17,
-          "ga": 9,
-          "gd": 8,
-          "pts": 20
+          "team": "Chelsea",
+          "p": 14,
+          "w": 7,
+          "d": 1,
+          "l": 6,
+          "gf": 27,
+          "ga": 24,
+          "gd": 3,
+          "pts": 22
         },
         {
           "pos": 8,
-          "team": "Tottenham Hotspur",
-          "p": 12,
-          "w": 5,
-          "d": 3,
+          "team": "Bournemouth",
+          "p": 14,
+          "w": 6,
+          "d": 4,
           "l": 4,
-          "gf": 14,
-          "ga": 11,
+          "gf": 20,
+          "ga": 17,
           "gd": 3,
-          "pts": 18
+          "pts": 22
         },
         {
           "pos": 9,
           "team": "Hull City",
-          "p": 12,
-          "w": 4,
-          "d": 5,
+          "p": 14,
+          "w": 5,
+          "d": 6,
           "l": 3,
-          "gf": 16,
-          "ga": 13,
-          "gd": 3,
-          "pts": 17
+          "gf": 19,
+          "ga": 14,
+          "gd": 5,
+          "pts": 21
         },
         {
           "pos": 10,
-          "team": "Everton",
-          "p": 12,
-          "w": 4,
+          "team": "Tottenham Hotspur",
+          "p": 14,
+          "w": 5,
           "d": 5,
-          "l": 3,
-          "gf": 13,
-          "ga": 15,
-          "gd": -2,
-          "pts": 17
+          "l": 4,
+          "gf": 16,
+          "ga": 13,
+          "gd": 3,
+          "pts": 20
         },
         {
           "pos": 11,
-          "team": "Chelsea",
-          "p": 12,
-          "w": 5,
-          "d": 1,
-          "l": 6,
-          "gf": 22,
+          "team": "Aston Villa",
+          "p": 14,
+          "w": 4,
+          "d": 7,
+          "l": 3,
+          "gf": 21,
           "ga": 23,
-          "gd": -1,
-          "pts": 16
+          "gd": -2,
+          "pts": 19
         },
         {
           "pos": 12,
           "team": "Newcastle United",
-          "p": 12,
-          "w": 4,
+          "p": 14,
+          "w": 5,
           "d": 4,
-          "l": 4,
-          "gf": 16,
-          "ga": 18,
+          "l": 5,
+          "gf": 18,
+          "ga": 20,
           "gd": -2,
-          "pts": 16
+          "pts": 19
         },
         {
           "pos": 13,
-          "team": "Aston Villa",
-          "p": 12,
-          "w": 3,
+          "team": "Everton",
+          "p": 14,
+          "w": 4,
           "d": 6,
-          "l": 3,
+          "l": 4,
           "gf": 16,
           "ga": 19,
           "gd": -3,
-          "pts": 15
+          "pts": 18
         },
         {
           "pos": 14,
           "team": "Coventry City",
-          "p": 13,
+          "p": 14,
           "w": 5,
           "d": 0,
-          "l": 8,
-          "gf": 15,
-          "ga": 24,
-          "gd": -9,
+          "l": 9,
+          "gf": 16,
+          "ga": 27,
+          "gd": -11,
           "pts": 15
         },
         {
           "pos": 15,
           "team": "Nottingham Forest",
-          "p": 12,
+          "p": 14,
           "w": 3,
-          "d": 3,
+          "d": 5,
           "l": 6,
-          "gf": 12,
-          "ga": 17,
+          "gf": 13,
+          "ga": 18,
           "gd": -5,
-          "pts": 12
+          "pts": 14
         },
         {
           "pos": 16,
-          "team": "Ipswich Town",
-          "p": 13,
-          "w": 3,
-          "d": 3,
-          "l": 7,
-          "gf": 17,
-          "ga": 26,
-          "gd": -9,
-          "pts": 12
+          "team": "Fulham",
+          "p": 14,
+          "w": 2,
+          "d": 7,
+          "l": 5,
+          "gf": 15,
+          "ga": 18,
+          "gd": -3,
+          "pts": 13
         },
         {
           "pos": 17,
-          "team": "Fulham",
-          "p": 12,
-          "w": 2,
-          "d": 5,
-          "l": 5,
-          "gf": 12,
-          "ga": 15,
-          "gd": -3,
-          "pts": 11
+          "team": "Ipswich Town",
+          "p": 14,
+          "w": 3,
+          "d": 3,
+          "l": 8,
+          "gf": 18,
+          "ga": 28,
+          "gd": -10,
+          "pts": 12
         },
         {
           "pos": 18,
           "team": "Sunderland",
-          "p": 12,
-          "w": 2,
+          "p": 14,
+          "w": 3,
           "d": 3,
-          "l": 7,
-          "gf": 8,
-          "ga": 19,
+          "l": 8,
+          "gf": 10,
+          "ga": 21,
           "gd": -11,
-          "pts": 9
+          "pts": 12
         },
         {
           "pos": 19,
           "team": "Manchester United",
-          "p": 12,
-          "w": 1,
+          "p": 14,
+          "w": 2,
           "d": 5,
-          "l": 6,
-          "gf": 14,
-          "ga": 27,
-          "gd": -13,
-          "pts": 8
+          "l": 7,
+          "gf": 18,
+          "ga": 30,
+          "gd": -12,
+          "pts": 11
         },
         {
           "pos": 20,
           "team": "Crystal Palace",
-          "p": 12,
+          "p": 14,
           "w": 2,
-          "d": 1,
-          "l": 9,
-          "gf": 14,
-          "ga": 30,
-          "gd": -16,
-          "pts": 7
+          "d": 2,
+          "l": 10,
+          "gf": 18,
+          "ga": 35,
+          "gd": -17,
+          "pts": 8
         }
       ],
       "scorers": [
         {
           "player": "Erling Haaland",
           "team": "Manchester City",
-          "goals": 10
+          "goals": 12
+        },
+        {
+          "player": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "goals": 7
+        },
+        {
+          "player": "Thierno Barry",
+          "team": "Everton",
+          "goals": 7
         },
         {
           "player": "Alexander Isak",
@@ -264,8 +274,8 @@
           "goals": 7
         },
         {
-          "player": "Marcus Tavernier",
-          "team": "Bournemouth",
+          "player": "Harvey Barnes",
+          "team": "Newcastle United",
           "goals": 6
         },
         {
@@ -274,8 +284,13 @@
           "goals": 6
         },
         {
-          "player": "Thierno Barry",
-          "team": "Everton",
+          "player": "Marcus Tavernier",
+          "team": "Bournemouth",
+          "goals": 6
+        },
+        {
+          "player": "Oliver McBurnie",
+          "team": "Hull City",
           "goals": 6
         },
         {
@@ -287,24 +302,9 @@
           "player": "Morgan Rogers",
           "team": "Chelsea",
           "goals": 5
-        },
-        {
-          "player": "Oliver McBurnie",
-          "team": "Hull City",
-          "goals": 5
-        },
-        {
-          "player": "Dominic Calvert-Lewin",
-          "team": "Leeds United",
-          "goals": 5
-        },
-        {
-          "player": "Rayan Cherki",
-          "team": "Manchester City",
-          "goals": 5
         }
       ],
-      "meta": "Premier League 2026-27 table: Arsenal lead with 29 points, Manchester City 23, Brighton & Hove Albion 22 — Erling Haaland is the top scorer with 10 goals; Matchweek 14 — 2–6 December 2026 and results."
+      "meta": "Premier League 2026-27 table: Arsenal lead with 31 points, Manchester City 27, Liverpool 25 — Erling Haaland is the top scorer with 12 goals; Matchweek 15 — 12–12 December 2026 and results."
     },
     {
       "id": "la-liga",
@@ -312,248 +312,248 @@
       "short": "La Liga",
       "country": "Spain",
       "season": "2026-27",
-      "round": "Matchweek 14",
-      "next_round": "Matchweek 15 — 2–6 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Wednesday 2 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 16",
+      "next_round": "Matchweek 17 — 9–12 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
           "team": "FC Barcelona",
-          "p": 14,
-          "w": 13,
+          "p": 16,
+          "w": 15,
           "d": 0,
           "l": 1,
-          "gf": 56,
-          "ga": 16,
-          "gd": 40,
-          "pts": 39
+          "gf": 62,
+          "ga": 18,
+          "gd": 44,
+          "pts": 45
         },
         {
           "pos": 2,
-          "team": "Atlético Madrid",
-          "p": 14,
-          "w": 11,
+          "team": "Real Madrid",
+          "p": 16,
+          "w": 12,
           "d": 1,
-          "l": 2,
-          "gf": 29,
-          "ga": 12,
-          "gd": 17,
-          "pts": 34
+          "l": 3,
+          "gf": 39,
+          "ga": 14,
+          "gd": 25,
+          "pts": 37
         },
         {
           "pos": 3,
-          "team": "Real Madrid",
-          "p": 14,
+          "team": "Atlético Madrid",
+          "p": 16,
           "w": 11,
-          "d": 0,
-          "l": 3,
-          "gf": 34,
-          "ga": 13,
-          "gd": 21,
-          "pts": 33
+          "d": 1,
+          "l": 4,
+          "gf": 35,
+          "ga": 20,
+          "gd": 15,
+          "pts": 34
         },
         {
           "pos": 4,
           "team": "Real Betis",
-          "p": 14,
-          "w": 8,
+          "p": 15,
+          "w": 9,
           "d": 3,
           "l": 3,
-          "gf": 21,
-          "ga": 17,
-          "gd": 4,
-          "pts": 27
+          "gf": 27,
+          "ga": 22,
+          "gd": 5,
+          "pts": 30
         },
         {
           "pos": 5,
           "team": "Sevilla FC",
-          "p": 14,
-          "w": 6,
+          "p": 15,
+          "w": 7,
           "d": 4,
           "l": 4,
-          "gf": 22,
-          "ga": 22,
-          "gd": 0,
-          "pts": 22
+          "gf": 28,
+          "ga": 23,
+          "gd": 5,
+          "pts": 25
         },
         {
           "pos": 6,
           "team": "Real Sociedad",
-          "p": 14,
+          "p": 16,
           "w": 7,
           "d": 1,
-          "l": 6,
-          "gf": 25,
-          "ga": 27,
-          "gd": -2,
+          "l": 8,
+          "gf": 26,
+          "ga": 34,
+          "gd": -8,
           "pts": 22
         },
         {
           "pos": 7,
-          "team": "Racing Santander",
-          "p": 14,
+          "team": "Villarreal CF",
+          "p": 15,
           "w": 6,
-          "d": 2,
+          "d": 3,
           "l": 6,
-          "gf": 23,
-          "ga": 33,
-          "gd": -10,
-          "pts": 20
+          "gf": 24,
+          "ga": 20,
+          "gd": 4,
+          "pts": 21
         },
         {
           "pos": 8,
           "team": "Athletic Bilbao",
-          "p": 13,
+          "p": 14,
           "w": 5,
-          "d": 4,
+          "d": 5,
           "l": 4,
-          "gf": 19,
-          "ga": 15,
+          "gf": 20,
+          "ga": 16,
           "gd": 4,
-          "pts": 19
+          "pts": 20
         },
         {
           "pos": 9,
           "team": "Deportivo Alavés",
-          "p": 14,
+          "p": 15,
           "w": 5,
-          "d": 4,
+          "d": 5,
           "l": 5,
-          "gf": 20,
-          "ga": 19,
+          "gf": 22,
+          "ga": 21,
           "gd": 1,
-          "pts": 19
+          "pts": 20
         },
         {
           "pos": 10,
-          "team": "Villarreal CF",
+          "team": "Racing Santander",
+          "p": 15,
+          "w": 6,
+          "d": 2,
+          "l": 7,
+          "gf": 24,
+          "ga": 35,
+          "gd": -11,
+          "pts": 20
+        },
+        {
+          "pos": 11,
+          "team": "CA Osasuna",
+          "p": 15,
+          "w": 5,
+          "d": 4,
+          "l": 6,
+          "gf": 16,
+          "ga": 24,
+          "gd": -8,
+          "pts": 19
+        },
+        {
+          "pos": 12,
+          "team": "Deportivo La Coruña",
+          "p": 15,
+          "w": 4,
+          "d": 6,
+          "l": 5,
+          "gf": 19,
+          "ga": 23,
+          "gd": -4,
+          "pts": 18
+        },
+        {
+          "pos": 13,
+          "team": "Rayo Vallecano",
           "p": 14,
           "w": 5,
           "d": 3,
           "l": 6,
-          "gf": 21,
-          "ga": 19,
-          "gd": 2,
+          "gf": 18,
+          "ga": 23,
+          "gd": -5,
           "pts": 18
         },
         {
-          "pos": 11,
-          "team": "RCD Espanyol",
-          "p": 14,
-          "w": 4,
-          "d": 4,
-          "l": 6,
-          "gf": 14,
-          "ga": 14,
-          "gd": 0,
-          "pts": 16
-        },
-        {
-          "pos": 12,
-          "team": "CA Osasuna",
-          "p": 14,
-          "w": 4,
-          "d": 4,
-          "l": 6,
-          "gf": 14,
-          "ga": 24,
-          "gd": -10,
-          "pts": 16
-        },
-        {
-          "pos": 13,
-          "team": "Deportivo La Coruña",
-          "p": 14,
-          "w": 3,
-          "d": 6,
-          "l": 5,
-          "gf": 17,
-          "ga": 22,
-          "gd": -5,
-          "pts": 15
-        },
-        {
           "pos": 14,
-          "team": "Rayo Vallecano",
-          "p": 13,
+          "team": "RCD Espanyol",
+          "p": 15,
           "w": 4,
-          "d": 3,
+          "d": 5,
           "l": 6,
           "gf": 16,
-          "ga": 22,
-          "gd": -6,
-          "pts": 15
+          "ga": 16,
+          "gd": 0,
+          "pts": 17
         },
         {
           "pos": 15,
-          "team": "Celta Vigo",
-          "p": 14,
-          "w": 2,
-          "d": 7,
-          "l": 5,
-          "gf": 12,
-          "ga": 14,
-          "gd": -2,
-          "pts": 13
+          "team": "Valencia CF",
+          "p": 15,
+          "w": 4,
+          "d": 4,
+          "l": 7,
+          "gf": 13,
+          "ga": 21,
+          "gd": -8,
+          "pts": 16
         },
         {
           "pos": 16,
-          "team": "Valencia CF",
-          "p": 14,
-          "w": 3,
-          "d": 4,
-          "l": 7,
-          "gf": 10,
-          "ga": 21,
-          "gd": -11,
+          "team": "Celta Vigo",
+          "p": 15,
+          "w": 2,
+          "d": 7,
+          "l": 6,
+          "gf": 13,
+          "ga": 18,
+          "gd": -5,
           "pts": 13
         },
         {
           "pos": 17,
           "team": "Getafe CF",
-          "p": 14,
+          "p": 15,
           "w": 3,
           "d": 4,
-          "l": 7,
+          "l": 8,
           "gf": 8,
-          "ga": 21,
-          "gd": -13,
+          "ga": 24,
+          "gd": -16,
           "pts": 13
         },
         {
           "pos": 18,
           "team": "Levante UD",
-          "p": 14,
+          "p": 15,
           "w": 2,
           "d": 6,
-          "l": 6,
-          "gf": 18,
-          "ga": 25,
-          "gd": -7,
+          "l": 7,
+          "gf": 19,
+          "ga": 27,
+          "gd": -8,
           "pts": 12
         },
         {
           "pos": 19,
           "team": "Elche CF",
-          "p": 14,
+          "p": 15,
           "w": 2,
           "d": 5,
-          "l": 7,
+          "l": 8,
           "gf": 17,
-          "ga": 24,
-          "gd": -7,
+          "ga": 26,
+          "gd": -9,
           "pts": 11
         },
         {
           "pos": 20,
           "team": "Málaga CF",
-          "p": 14,
+          "p": 15,
           "w": 0,
           "d": 5,
-          "l": 9,
-          "gf": 12,
-          "ga": 28,
-          "gd": -16,
+          "l": 10,
+          "gf": 13,
+          "ga": 34,
+          "gd": -21,
           "pts": 5
         }
       ],
@@ -561,7 +561,7 @@
         {
           "player": "Raphinha",
           "team": "FC Barcelona",
-          "goals": 18
+          "goals": 21
         },
         {
           "player": "Kylian Mbappé",
@@ -569,19 +569,24 @@
           "goals": 14
         },
         {
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona",
+          "goals": 12
+        },
+        {
           "player": "Yassir Zabiri",
           "team": "Racing Santander",
           "goals": 12
         },
         {
-          "player": "Lamine Yamal",
-          "team": "FC Barcelona",
-          "goals": 11
-        },
-        {
           "player": "Ante Budimir",
           "team": "CA Osasuna",
-          "goals": 9
+          "goals": 10
+        },
+        {
+          "player": "Roberto Fernández",
+          "team": "RCD Espanyol",
+          "goals": 8
         },
         {
           "player": "Fermín López",
@@ -589,27 +594,22 @@
           "goals": 8
         },
         {
-          "player": "Roberto Fernández",
-          "team": "RCD Espanyol",
+          "player": "Álex Baena",
+          "team": "Atlético Madrid",
+          "goals": 7
+        },
+        {
+          "player": "Alejandro Grimaldo",
+          "team": "Atlético Madrid",
           "goals": 7
         },
         {
           "player": "Sergio Camello",
           "team": "Rayo Vallecano",
           "goals": 7
-        },
-        {
-          "player": "Adrián Niño",
-          "team": "Málaga CF",
-          "goals": 7
-        },
-        {
-          "player": "Fer Niño",
-          "team": "Elche CF",
-          "goals": 6
         }
       ],
-      "meta": "La Liga 2026-27 table: FC Barcelona lead with 39 points, Atlético Madrid 34, Real Madrid 33 — Raphinha is the top scorer with 18 goals; Matchweek 15 — 2–6 December 2026 and results."
+      "meta": "La Liga 2026-27 table: FC Barcelona lead with 45 points, Real Madrid 37, Atlético Madrid 34 — Raphinha is the top scorer with 21 goals; Matchweek 17 — 9–12 December 2026 and results."
     },
     {
       "id": "serie-a",
@@ -617,249 +617,249 @@
       "short": "Serie A",
       "country": "Italy",
       "season": "2026-27",
-      "round": "Matchweek 13",
-      "next_round": "Matchweek 14 — 4–6 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Wednesday 2 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 14",
+      "next_round": "Matchweek 15 — 11–12 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
           "team": "SS Lazio",
-          "p": 13,
+          "p": 14,
           "w": 11,
-          "d": 2,
+          "d": 3,
           "l": 0,
-          "gf": 30,
-          "ga": 10,
+          "gf": 32,
+          "ga": 12,
           "gd": 20,
-          "pts": 35
+          "pts": 36
         },
         {
           "pos": 2,
           "team": "AS Roma",
-          "p": 13,
+          "p": 14,
           "w": 10,
           "d": 3,
-          "l": 0,
+          "l": 1,
           "gf": 40,
-          "ga": 11,
-          "gd": 29,
+          "ga": 12,
+          "gd": 28,
           "pts": 33
         },
         {
           "pos": 3,
           "team": "Inter Milan",
-          "p": 13,
+          "p": 14,
           "w": 10,
-          "d": 2,
+          "d": 3,
           "l": 1,
-          "gf": 36,
-          "ga": 17,
+          "gf": 40,
+          "ga": 21,
           "gd": 19,
-          "pts": 32
+          "pts": 33
         },
         {
           "pos": 4,
           "team": "AC Milan",
-          "p": 13,
-          "w": 9,
+          "p": 14,
+          "w": 10,
           "d": 3,
           "l": 1,
-          "gf": 29,
+          "gf": 30,
           "ga": 14,
-          "gd": 15,
-          "pts": 30
+          "gd": 16,
+          "pts": 33
         },
         {
           "pos": 5,
           "team": "Como 1907",
-          "p": 13,
+          "p": 14,
           "w": 9,
           "d": 2,
-          "l": 2,
+          "l": 3,
           "gf": 23,
-          "ga": 10,
-          "gd": 13,
+          "ga": 12,
+          "gd": 11,
           "pts": 29
         },
         {
           "pos": 6,
           "team": "Frosinone Calcio",
-          "p": 13,
+          "p": 14,
           "w": 7,
-          "d": 2,
+          "d": 3,
           "l": 4,
-          "gf": 28,
-          "ga": 20,
+          "gf": 32,
+          "ga": 24,
           "gd": 8,
-          "pts": 23
+          "pts": 24
         },
         {
           "pos": 7,
           "team": "Juventus FC",
-          "p": 13,
-          "w": 6,
+          "p": 14,
+          "w": 7,
           "d": 3,
           "l": 4,
-          "gf": 19,
+          "gf": 23,
           "ga": 15,
-          "gd": 4,
-          "pts": 21
+          "gd": 8,
+          "pts": 24
         },
         {
           "pos": 8,
-          "team": "SSC Napoli",
-          "p": 13,
-          "w": 5,
+          "team": "Bologna FC",
+          "p": 14,
+          "w": 6,
           "d": 4,
           "l": 4,
-          "gf": 19,
-          "ga": 14,
-          "gd": 5,
-          "pts": 19
+          "gf": 18,
+          "ga": 15,
+          "gd": 3,
+          "pts": 22
         },
         {
           "pos": 9,
-          "team": "Bologna FC",
-          "p": 13,
+          "team": "SSC Napoli",
+          "p": 14,
           "w": 5,
           "d": 4,
-          "l": 4,
-          "gf": 17,
+          "l": 5,
+          "gf": 19,
           "ga": 15,
-          "gd": 2,
+          "gd": 4,
           "pts": 19
         },
         {
           "pos": 10,
           "team": "Atalanta BC",
-          "p": 13,
+          "p": 14,
           "w": 5,
-          "d": 3,
+          "d": 4,
           "l": 5,
-          "gf": 23,
-          "ga": 25,
+          "gf": 25,
+          "ga": 27,
           "gd": -2,
-          "pts": 18
+          "pts": 19
         },
         {
           "pos": 11,
           "team": "Genoa CFC",
-          "p": 13,
+          "p": 14,
           "w": 5,
-          "d": 1,
+          "d": 2,
           "l": 7,
-          "gf": 13,
-          "ga": 20,
+          "gf": 15,
+          "ga": 22,
           "gd": -7,
-          "pts": 16
+          "pts": 17
         },
         {
           "pos": 12,
           "team": "Cagliari Calcio",
-          "p": 13,
+          "p": 14,
           "w": 5,
           "d": 1,
-          "l": 7,
-          "gf": 10,
-          "ga": 18,
-          "gd": -8,
+          "l": 8,
+          "gf": 11,
+          "ga": 21,
+          "gd": -10,
           "pts": 16
         },
         {
           "pos": 13,
           "team": "Torino FC",
-          "p": 13,
+          "p": 14,
           "w": 4,
-          "d": 2,
+          "d": 3,
           "l": 7,
-          "gf": 16,
-          "ga": 20,
+          "gf": 18,
+          "ga": 22,
           "gd": -4,
-          "pts": 14
+          "pts": 15
         },
         {
           "pos": 14,
           "team": "AC Monza",
-          "p": 13,
-          "w": 3,
+          "p": 14,
+          "w": 4,
           "d": 1,
           "l": 9,
-          "gf": 20,
+          "gf": 22,
           "ga": 29,
-          "gd": -9,
-          "pts": 10
+          "gd": -7,
+          "pts": 13
         },
         {
           "pos": 15,
           "team": "US Lecce",
-          "p": 13,
-          "w": 3,
+          "p": 14,
+          "w": 4,
           "d": 1,
           "l": 9,
-          "gf": 13,
+          "gf": 14,
           "ga": 27,
-          "gd": -14,
-          "pts": 10
+          "gd": -13,
+          "pts": 13
         },
         {
           "pos": 16,
           "team": "ACF Fiorentina",
-          "p": 13,
-          "w": 2,
+          "p": 14,
+          "w": 3,
           "d": 3,
           "l": 8,
-          "gf": 17,
-          "ga": 29,
-          "gd": -12,
-          "pts": 9
+          "gf": 20,
+          "ga": 30,
+          "gd": -10,
+          "pts": 12
         },
         {
           "pos": 17,
-          "team": "Udinese Calcio",
-          "p": 13,
-          "w": 2,
-          "d": 3,
-          "l": 8,
-          "gf": 14,
+          "team": "Venezia FC",
+          "p": 14,
+          "w": 3,
+          "d": 1,
+          "l": 10,
+          "gf": 10,
           "ga": 26,
-          "gd": -12,
-          "pts": 9
+          "gd": -16,
+          "pts": 10
         },
         {
           "pos": 18,
           "team": "US Sassuolo Calcio",
-          "p": 13,
+          "p": 14,
           "w": 2,
           "d": 3,
-          "l": 8,
-          "gf": 16,
-          "ga": 31,
-          "gd": -15,
+          "l": 9,
+          "gf": 17,
+          "ga": 33,
+          "gd": -16,
           "pts": 9
         },
         {
           "pos": 19,
-          "team": "Parma Calcio",
-          "p": 13,
+          "team": "Udinese Calcio",
+          "p": 14,
           "w": 2,
-          "d": 2,
+          "d": 3,
           "l": 9,
-          "gf": 10,
-          "ga": 25,
-          "gd": -15,
-          "pts": 8
+          "gf": 14,
+          "ga": 30,
+          "gd": -16,
+          "pts": 9
         },
         {
           "pos": 20,
-          "team": "Venezia FC",
-          "p": 13,
+          "team": "Parma Calcio",
+          "p": 14,
           "w": 2,
-          "d": 1,
+          "d": 2,
           "l": 10,
-          "gf": 8,
-          "ga": 25,
-          "gd": -17,
-          "pts": 7
+          "gf": 10,
+          "ga": 26,
+          "gd": -16,
+          "pts": 8
         }
       ],
       "scorers": [
@@ -871,15 +871,20 @@
         {
           "player": "Gustavo Varela",
           "team": "AC Monza",
-          "goals": 11
+          "goals": 12
         },
         {
           "player": "Nikola Krstovic",
           "team": "Atalanta BC",
-          "goals": 8
+          "goals": 9
         },
         {
           "player": "Marcus Thuram",
+          "team": "Inter Milan",
+          "goals": 9
+        },
+        {
+          "player": "Pio Esposito",
           "team": "Inter Milan",
           "goals": 8
         },
@@ -894,8 +899,8 @@
           "goals": 7
         },
         {
-          "player": "Pio Esposito",
-          "team": "Inter Milan",
+          "player": "Mateo Pellegrino",
+          "team": "ACF Fiorentina",
           "goals": 6
         },
         {
@@ -907,14 +912,9 @@
           "player": "Tijjani Noslin",
           "team": "SS Lazio",
           "goals": 6
-        },
-        {
-          "player": "Adrien Rabiot",
-          "team": "AC Milan",
-          "goals": 6
         }
       ],
-      "meta": "Serie A 2026-27 table: SS Lazio lead with 35 points, AS Roma 33, Inter Milan 32 — Donyell Malen is the top scorer with 13 goals; Matchweek 14 — 4–6 December 2026 and results."
+      "meta": "Serie A 2026-27 table: SS Lazio lead with 36 points, AS Roma 33, Inter Milan 33 — Donyell Malen is the top scorer with 13 goals; Matchweek 15 — 11–12 December 2026 and results."
     },
     {
       "id": "bundesliga",
@@ -922,246 +922,251 @@
       "short": "Bundesliga",
       "country": "Germany",
       "season": "2026-27",
-      "round": "Matchweek 11",
-      "next_round": "Matchweek 12 — 4–6 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Wednesday 2 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 12",
+      "next_round": "Matchweek 13 — 11–12 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
           "team": "Borussia Dortmund",
-          "p": 11,
-          "w": 7,
+          "p": 12,
+          "w": 8,
           "d": 3,
           "l": 1,
-          "gf": 18,
+          "gf": 19,
           "ga": 9,
-          "gd": 9,
-          "pts": 24
+          "gd": 10,
+          "pts": 27
         },
         {
           "pos": 2,
           "team": "FC Bayern Munich",
-          "p": 11,
-          "w": 6,
+          "p": 12,
+          "w": 7,
           "d": 5,
           "l": 0,
-          "gf": 30,
+          "gf": 31,
           "ga": 10,
-          "gd": 20,
-          "pts": 23
+          "gd": 21,
+          "pts": 26
         },
         {
           "pos": 3,
-          "team": "SC Freiburg",
-          "p": 11,
-          "w": 7,
-          "d": 2,
-          "l": 2,
-          "gf": 23,
-          "ga": 12,
-          "gd": 11,
-          "pts": 23
+          "team": "Bayer 04 Leverkusen",
+          "p": 12,
+          "w": 8,
+          "d": 1,
+          "l": 3,
+          "gf": 29,
+          "ga": 19,
+          "gd": 10,
+          "pts": 25
         },
         {
           "pos": 4,
-          "team": "RB Leipzig",
-          "p": 11,
+          "team": "SC Freiburg",
+          "p": 12,
           "w": 7,
-          "d": 1,
-          "l": 3,
-          "gf": 34,
-          "ga": 16,
-          "gd": 18,
-          "pts": 22
+          "d": 3,
+          "l": 2,
+          "gf": 24,
+          "ga": 13,
+          "gd": 11,
+          "pts": 24
         },
         {
           "pos": 5,
-          "team": "Bayer 04 Leverkusen",
-          "p": 11,
+          "team": "RB Leipzig",
+          "p": 12,
           "w": 7,
           "d": 1,
-          "l": 3,
-          "gf": 26,
-          "ga": 18,
-          "gd": 8,
+          "l": 4,
+          "gf": 35,
+          "ga": 19,
+          "gd": 16,
           "pts": 22
         },
         {
           "pos": 6,
           "team": "SV Werder Bremen",
-          "p": 11,
+          "p": 12,
           "w": 5,
           "d": 4,
-          "l": 2,
-          "gf": 24,
-          "ga": 18,
-          "gd": 6,
+          "l": 3,
+          "gf": 25,
+          "ga": 20,
+          "gd": 5,
           "pts": 19
         },
         {
           "pos": 7,
           "team": "Eintracht Frankfurt",
-          "p": 11,
-          "w": 4,
+          "p": 12,
+          "w": 5,
           "d": 4,
           "l": 3,
-          "gf": 18,
-          "ga": 22,
-          "gd": -4,
-          "pts": 16
+          "gf": 20,
+          "ga": 23,
+          "gd": -3,
+          "pts": 19
         },
         {
           "pos": 8,
           "team": "FC Augsburg",
-          "p": 11,
-          "w": 4,
+          "p": 12,
+          "w": 5,
           "d": 3,
           "l": 4,
-          "gf": 27,
+          "gf": 29,
           "ga": 21,
-          "gd": 6,
-          "pts": 15
+          "gd": 8,
+          "pts": 18
         },
         {
           "pos": 9,
-          "team": "VfB Stuttgart",
-          "p": 11,
-          "w": 4,
-          "d": 2,
-          "l": 5,
-          "gf": 17,
-          "ga": 17,
+          "team": "1. FSV Mainz 05",
+          "p": 12,
+          "w": 5,
+          "d": 1,
+          "l": 6,
+          "gf": 24,
+          "ga": 24,
           "gd": 0,
-          "pts": 14
+          "pts": 16
         },
         {
           "pos": 10,
-          "team": "1. FC Köln",
-          "p": 11,
-          "w": 3,
-          "d": 4,
-          "l": 4,
-          "gf": 16,
-          "ga": 15,
-          "gd": 1,
-          "pts": 13
+          "team": "SV Elversberg",
+          "p": 12,
+          "w": 5,
+          "d": 1,
+          "l": 6,
+          "gf": 22,
+          "ga": 26,
+          "gd": -4,
+          "pts": 16
         },
         {
           "pos": 11,
-          "team": "SC Paderborn 07",
-          "p": 11,
-          "w": 3,
-          "d": 4,
-          "l": 4,
-          "gf": 16,
-          "ga": 16,
-          "gd": 0,
-          "pts": 13
+          "team": "Hamburger SV",
+          "p": 12,
+          "w": 5,
+          "d": 1,
+          "l": 6,
+          "gf": 12,
+          "ga": 25,
+          "gd": -13,
+          "pts": 16
         },
         {
           "pos": 12,
-          "team": "1. FSV Mainz 05",
-          "p": 11,
+          "team": "VfB Stuttgart",
+          "p": 12,
           "w": 4,
-          "d": 1,
+          "d": 2,
           "l": 6,
-          "gf": 21,
-          "ga": 23,
-          "gd": -2,
-          "pts": 13
+          "gf": 19,
+          "ga": 22,
+          "gd": -3,
+          "pts": 14
         },
         {
           "pos": 13,
-          "team": "SV Elversberg",
-          "p": 11,
-          "w": 4,
-          "d": 1,
-          "l": 6,
-          "gf": 17,
-          "ga": 24,
-          "gd": -7,
+          "team": "1. FC Köln",
+          "p": 12,
+          "w": 3,
+          "d": 4,
+          "l": 5,
+          "gf": 16,
+          "ga": 17,
+          "gd": -1,
           "pts": 13
         },
         {
           "pos": 14,
-          "team": "Hamburger SV",
-          "p": 11,
-          "w": 4,
-          "d": 1,
-          "l": 6,
-          "gf": 10,
-          "ga": 24,
-          "gd": -14,
+          "team": "SC Paderborn 07",
+          "p": 12,
+          "w": 3,
+          "d": 4,
+          "l": 5,
+          "gf": 16,
+          "ga": 17,
+          "gd": -1,
           "pts": 13
         },
         {
           "pos": 15,
           "team": "TSG Hoffenheim",
-          "p": 11,
+          "p": 12,
           "w": 4,
-          "d": 0,
+          "d": 1,
           "l": 7,
-          "gf": 16,
-          "ga": 22,
+          "gf": 17,
+          "ga": 23,
           "gd": -6,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 16,
           "team": "FC Schalke 04",
-          "p": 11,
+          "p": 12,
           "w": 1,
           "d": 4,
-          "l": 6,
+          "l": 7,
           "gf": 6,
-          "ga": 19,
-          "gd": -13,
+          "ga": 20,
+          "gd": -14,
           "pts": 7
         },
         {
           "pos": 17,
           "team": "1. FC Union Berlin",
-          "p": 11,
+          "p": 12,
           "w": 1,
           "d": 4,
-          "l": 6,
-          "gf": 9,
-          "ga": 28,
-          "gd": -19,
+          "l": 7,
+          "gf": 10,
+          "ga": 30,
+          "gd": -20,
           "pts": 7
         },
         {
           "pos": 18,
           "team": "Borussia Mönchengladbach",
-          "p": 11,
+          "p": 12,
           "w": 1,
           "d": 2,
-          "l": 8,
-          "gf": 15,
-          "ga": 29,
-          "gd": -14,
+          "l": 9,
+          "gf": 16,
+          "ga": 32,
+          "gd": -16,
           "pts": 5
         }
       ],
       "scorers": [
+        {
+          "player": "Patrik Schick",
+          "team": "Bayer 04 Leverkusen",
+          "goals": 13
+        },
         {
           "player": "Niclas Füllkrug",
           "team": "SV Werder Bremen",
           "goals": 11
         },
         {
-          "player": "Patrik Schick",
-          "team": "Bayer 04 Leverkusen",
-          "goals": 10
-        },
-        {
           "player": "Phillip Tietz",
           "team": "1. FSV Mainz 05",
-          "goals": 7
+          "goals": 8
         },
         {
           "player": "Younes Ebnoutalib",
           "team": "Eintracht Frankfurt",
+          "goals": 7
+        },
+        {
+          "player": "Michael Olise",
+          "team": "FC Bayern Munich",
           "goals": 7
         },
         {
@@ -1185,17 +1190,12 @@
           "goals": 6
         },
         {
-          "player": "Michael Olise",
-          "team": "FC Bayern Munich",
-          "goals": 6
-        },
-        {
           "player": "Rômulo",
           "team": "RB Leipzig",
           "goals": 6
         }
       ],
-      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 24 points, FC Bayern Munich 23, SC Freiburg 23 — Niclas Füllkrug is the top scorer with 11 goals; Matchweek 12 — 4–6 December 2026 and results."
+      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 27 points, FC Bayern Munich 26, Bayer 04 Leverkusen 25 — Patrik Schick is the top scorer with 13 goals; Matchweek 13 — 11–12 December 2026 and results."
     },
     {
       "id": "ligue-1",
@@ -1203,228 +1203,233 @@
       "short": "Ligue 1",
       "country": "France",
       "season": "2026-27",
-      "round": "Matchweek 12",
-      "next_round": "Matchweek 13 — 4–6 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Wednesday 2 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 13",
+      "next_round": "Matchweek 14 — 11–12 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
           "team": "Paris Saint-Germain",
-          "p": 12,
-          "w": 9,
+          "p": 13,
+          "w": 10,
           "d": 2,
           "l": 1,
-          "gf": 27,
+          "gf": 29,
           "ga": 12,
-          "gd": 15,
-          "pts": 29
+          "gd": 17,
+          "pts": 32
         },
         {
           "pos": 2,
+          "team": "Olympique de Marseille",
+          "p": 13,
+          "w": 8,
+          "d": 0,
+          "l": 5,
+          "gf": 27,
+          "ga": 17,
+          "gd": 10,
+          "pts": 24
+        },
+        {
+          "pos": 3,
           "team": "Paris FC",
-          "p": 12,
+          "p": 13,
           "w": 7,
-          "d": 2,
+          "d": 3,
           "l": 3,
           "gf": 21,
           "ga": 11,
           "gd": 10,
-          "pts": 23
-        },
-        {
-          "pos": 3,
-          "team": "Olympique de Marseille",
-          "p": 12,
-          "w": 7,
-          "d": 0,
-          "l": 5,
-          "gf": 26,
-          "ga": 17,
-          "gd": 9,
-          "pts": 21
+          "pts": 24
         },
         {
           "pos": 4,
-          "team": "Brest",
-          "p": 12,
-          "w": 6,
-          "d": 3,
-          "l": 3,
-          "gf": 20,
-          "ga": 12,
-          "gd": 8,
-          "pts": 21
+          "team": "Olympique Lyonnais",
+          "p": 13,
+          "w": 7,
+          "d": 2,
+          "l": 4,
+          "gf": 19,
+          "ga": 13,
+          "gd": 6,
+          "pts": 23
         },
         {
           "pos": 5,
-          "team": "Lille OSC",
-          "p": 12,
+          "team": "AS Monaco",
+          "p": 13,
           "w": 6,
-          "d": 3,
-          "l": 3,
-          "gf": 15,
-          "ga": 10,
+          "d": 5,
+          "l": 2,
+          "gf": 19,
+          "ga": 14,
           "gd": 5,
-          "pts": 21
+          "pts": 23
         },
         {
           "pos": 6,
-          "team": "OGC Nice",
-          "p": 12,
+          "team": "Lille OSC",
+          "p": 13,
           "w": 6,
-          "d": 2,
-          "l": 4,
-          "gf": 21,
-          "ga": 16,
+          "d": 4,
+          "l": 3,
+          "gf": 16,
+          "ga": 11,
           "gd": 5,
-          "pts": 20
+          "pts": 22
         },
         {
           "pos": 7,
-          "team": "Olympique Lyonnais",
-          "p": 12,
+          "team": "Brest",
+          "p": 13,
           "w": 6,
-          "d": 2,
+          "d": 3,
           "l": 4,
-          "gf": 17,
-          "ga": 12,
-          "gd": 5,
-          "pts": 20
+          "gf": 23,
+          "ga": 16,
+          "gd": 7,
+          "pts": 21
         },
         {
           "pos": 8,
-          "team": "AS Monaco",
-          "p": 12,
-          "w": 5,
-          "d": 5,
-          "l": 2,
-          "gf": 17,
-          "ga": 13,
+          "team": "OGC Nice",
+          "p": 13,
+          "w": 6,
+          "d": 2,
+          "l": 5,
+          "gf": 21,
+          "ga": 17,
           "gd": 4,
           "pts": 20
         },
         {
           "pos": 9,
-          "team": "RC Lens",
-          "p": 12,
-          "w": 5,
+          "team": "Stade Rennais",
+          "p": 13,
+          "w": 6,
           "d": 2,
           "l": 5,
-          "gf": 23,
-          "ga": 18,
-          "gd": 5,
-          "pts": 17
+          "gf": 28,
+          "ga": 28,
+          "gd": 0,
+          "pts": 20
         },
         {
           "pos": 10,
-          "team": "Toulouse FC",
-          "p": 12,
-          "w": 4,
-          "d": 5,
-          "l": 3,
-          "gf": 19,
-          "ga": 17,
-          "gd": 2,
-          "pts": 17
+          "team": "FC Lorient",
+          "p": 13,
+          "w": 5,
+          "d": 4,
+          "l": 4,
+          "gf": 12,
+          "ga": 11,
+          "gd": 1,
+          "pts": 19
         },
         {
           "pos": 11,
-          "team": "Stade Rennais",
-          "p": 12,
+          "team": "RC Lens",
+          "p": 13,
           "w": 5,
           "d": 2,
-          "l": 5,
-          "gf": 24,
-          "ga": 25,
-          "gd": -1,
+          "l": 6,
+          "gf": 23,
+          "ga": 19,
+          "gd": 4,
           "pts": 17
         },
         {
           "pos": 12,
-          "team": "FC Lorient",
-          "p": 12,
+          "team": "Toulouse FC",
+          "p": 13,
           "w": 4,
-          "d": 4,
+          "d": 5,
           "l": 4,
-          "gf": 10,
-          "ga": 11,
-          "gd": -1,
-          "pts": 16
+          "gf": 19,
+          "ga": 19,
+          "gd": 0,
+          "pts": 17
         },
         {
           "pos": 13,
           "team": "Le Mans FC",
-          "p": 12,
+          "p": 13,
           "w": 3,
-          "d": 5,
+          "d": 6,
           "l": 4,
           "gf": 17,
           "ga": 22,
           "gd": -5,
-          "pts": 14
+          "pts": 15
         },
         {
           "pos": 14,
           "team": "RC Strasbourg Alsace",
-          "p": 12,
+          "p": 13,
           "w": 4,
           "d": 1,
-          "l": 7,
+          "l": 8,
           "gf": 21,
-          "ga": 24,
-          "gd": -3,
+          "ga": 26,
+          "gd": -5,
           "pts": 13
         },
         {
           "pos": 15,
-          "team": "ESTAC Troyes",
-          "p": 12,
+          "team": "AJ Auxerre",
+          "p": 13,
           "w": 3,
-          "d": 2,
+          "d": 3,
           "l": 7,
-          "gf": 11,
-          "ga": 22,
-          "gd": -11,
-          "pts": 11
+          "gf": 15,
+          "ga": 28,
+          "gd": -13,
+          "pts": 12
         },
         {
           "pos": 16,
-          "team": "AJ Auxerre",
-          "p": 12,
+          "team": "ESTAC Troyes",
+          "p": 13,
           "w": 3,
           "d": 2,
-          "l": 7,
-          "gf": 14,
-          "ga": 27,
-          "gd": -13,
+          "l": 8,
+          "gf": 12,
+          "ga": 24,
+          "gd": -12,
           "pts": 11
         },
         {
           "pos": 17,
           "team": "Angers SCO",
-          "p": 12,
+          "p": 13,
           "w": 2,
           "d": 2,
-          "l": 8,
-          "gf": 11,
-          "ga": 28,
-          "gd": -17,
+          "l": 9,
+          "gf": 12,
+          "ga": 30,
+          "gd": -18,
           "pts": 8
         },
         {
           "pos": 18,
           "team": "Le Havre AC",
-          "p": 12,
-          "w": 0,
+          "p": 13,
+          "w": 1,
           "d": 2,
           "l": 10,
-          "gf": 11,
+          "gf": 12,
           "ga": 28,
-          "gd": -17,
-          "pts": 2
+          "gd": -16,
+          "pts": 5
         }
       ],
       "scorers": [
+        {
+          "player": "Esteban Lepaul",
+          "team": "Stade Rennais",
+          "goals": 11
+        },
         {
           "player": "Amine Gouiri",
           "team": "Olympique de Marseille",
@@ -1441,9 +1446,14 @@
           "goals": 9
         },
         {
-          "player": "Esteban Lepaul",
-          "team": "Stade Rennais",
-          "goals": 9
+          "player": "Cameron Archer",
+          "team": "AJ Auxerre",
+          "goals": 7
+        },
+        {
+          "player": "Ludovic Ajorque",
+          "team": "Brest",
+          "goals": 6
         },
         {
           "player": "Louis Mafouta",
@@ -1451,8 +1461,8 @@
           "goals": 6
         },
         {
-          "player": "Cameron Archer",
-          "team": "AJ Auxerre",
+          "player": "Ferran Torres",
+          "team": "Paris Saint-Germain",
           "goals": 6
         },
         {
@@ -1464,19 +1474,9 @@
           "player": "Boulaye Dia",
           "team": "Stade Rennais",
           "goals": 6
-        },
-        {
-          "player": "Abdallah Sima",
-          "team": "RC Lens",
-          "goals": 6
-        },
-        {
-          "player": "Ludovic Ajorque",
-          "team": "Brest",
-          "goals": 5
         }
       ],
-      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 29 points, Paris FC 23, Olympique de Marseille 21 — Amine Gouiri is the top scorer with 9 goals; Matchweek 13 — 4–6 December 2026 and results."
+      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 32 points, Olympique de Marseille 24, Paris FC 24 — Esteban Lepaul is the top scorer with 11 goals; Matchweek 14 — 11–12 December 2026 and results."
     },
     {
       "id": "botola",
@@ -1737,5 +1737,5 @@
       "meta": "Botola Pro 2026-27 table: Kawkab Marrakech lead with 16 points, CODM Meknès 14, Wydad AC 14 — Imad Riahi is the top scorer with 6 goals; Round 8 — resumes Friday 27 November 2026 (LNFP decision); matches of clubs in African competitions postponed further and results."
     }
   ],
-  "note": "Full tables verified for every league (last checked Wednesday 2 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
+  "note": "Full tables verified for every league (last checked Tuesday 8 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
 }
