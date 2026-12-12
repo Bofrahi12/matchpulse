@@ -1,6 +1,6 @@
-/* MatchPulse — verified fallback data (Tuesday 8 December 2026), used only if data/*.json cannot be loaded */
+/* MatchPulse — verified fallback data (Saturday 12 December 2026), used only if data/*.json cannot be loaded */
 const FALLBACK = {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "leagues": [
     {
       "id": "premier-league",
@@ -9,8 +9,8 @@ const FALLBACK = {
       "country": "England",
       "season": "2026-27",
       "round": "Matchweek 14",
-      "next_round": "Matchweek 15 — 12–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 15 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -305,7 +305,7 @@ const FALLBACK = {
           "goals": 5
         }
       ],
-      "meta": "Premier League 2026-27 table: Arsenal lead with 31 points, Manchester City 27, Liverpool 25 — Erling Haaland is the top scorer with 12 goals; Matchweek 15 — 12–12 December 2026 and results."
+      "meta": "Premier League 2026-27 table: Arsenal lead with 31 points, Manchester City 27, Liverpool 25 — Erling Haaland is the top scorer with 12 goals; Matchweek 15 — 12–14 December 2026 and results."
     },
     {
       "id": "la-liga",
@@ -314,8 +314,8 @@ const FALLBACK = {
       "country": "Spain",
       "season": "2026-27",
       "round": "Matchweek 16",
-      "next_round": "Matchweek 17 — 9–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 17 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -368,17 +368,29 @@ const FALLBACK = {
         {
           "pos": 5,
           "team": "Sevilla FC",
-          "p": 15,
+          "p": 16,
           "w": 7,
-          "d": 4,
+          "d": 5,
           "l": 4,
           "gf": 28,
           "ga": 23,
           "gd": 5,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 6,
+          "team": "Athletic Bilbao",
+          "p": 15,
+          "w": 6,
+          "d": 5,
+          "l": 4,
+          "gf": 25,
+          "ga": 16,
+          "gd": 9,
+          "pts": 23
+        },
+        {
+          "pos": 7,
           "team": "Real Sociedad",
           "p": 16,
           "w": 7,
@@ -390,7 +402,7 @@ const FALLBACK = {
           "pts": 22
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Villarreal CF",
           "p": 15,
           "w": 6,
@@ -400,18 +412,6 @@ const FALLBACK = {
           "ga": 20,
           "gd": 4,
           "pts": 21
-        },
-        {
-          "pos": 8,
-          "team": "Athletic Bilbao",
-          "p": 14,
-          "w": 5,
-          "d": 5,
-          "l": 4,
-          "gf": 20,
-          "ga": 16,
-          "gd": 4,
-          "pts": 20
         },
         {
           "pos": 9,
@@ -464,13 +464,13 @@ const FALLBACK = {
         {
           "pos": 13,
           "team": "Rayo Vallecano",
-          "p": 14,
+          "p": 15,
           "w": 5,
           "d": 3,
-          "l": 6,
+          "l": 7,
           "gf": 18,
-          "ga": 23,
-          "gd": -5,
+          "ga": 28,
+          "gd": -10,
           "pts": 18
         },
         {
@@ -536,14 +536,14 @@ const FALLBACK = {
         {
           "pos": 19,
           "team": "Elche CF",
-          "p": 15,
+          "p": 16,
           "w": 2,
-          "d": 5,
+          "d": 6,
           "l": 8,
           "gf": 17,
           "ga": 26,
           "gd": -9,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 20,
@@ -610,7 +610,7 @@ const FALLBACK = {
           "goals": 7
         }
       ],
-      "meta": "La Liga 2026-27 table: FC Barcelona lead with 45 points, Real Madrid 37, Atlético Madrid 34 — Raphinha is the top scorer with 21 goals; Matchweek 17 — 9–12 December 2026 and results."
+      "meta": "La Liga 2026-27 table: FC Barcelona lead with 45 points, Real Madrid 37, Atlético Madrid 34 — Raphinha is the top scorer with 21 goals; Matchweek 17 — 12–14 December 2026 and results."
     },
     {
       "id": "serie-a",
@@ -618,9 +618,9 @@ const FALLBACK = {
       "short": "Serie A",
       "country": "Italy",
       "season": "2026-27",
-      "round": "Matchweek 14",
-      "next_round": "Matchweek 15 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 15",
+      "next_round": "Matchweek 16 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -685,14 +685,14 @@ const FALLBACK = {
         {
           "pos": 6,
           "team": "Frosinone Calcio",
-          "p": 14,
-          "w": 7,
+          "p": 15,
+          "w": 8,
           "d": 3,
           "l": 4,
-          "gf": 32,
-          "ga": 24,
-          "gd": 8,
-          "pts": 24
+          "gf": 35,
+          "ga": 26,
+          "gd": 9,
+          "pts": 27
         },
         {
           "pos": 7,
@@ -841,13 +841,13 @@ const FALLBACK = {
         {
           "pos": 19,
           "team": "Udinese Calcio",
-          "p": 14,
+          "p": 15,
           "w": 2,
           "d": 3,
-          "l": 9,
-          "gf": 14,
-          "ga": 30,
-          "gd": -16,
+          "l": 10,
+          "gf": 16,
+          "ga": 33,
+          "gd": -17,
           "pts": 9
         },
         {
@@ -915,7 +915,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "Serie A 2026-27 table: SS Lazio lead with 36 points, AS Roma 33, Inter Milan 33 — Donyell Malen is the top scorer with 13 goals; Matchweek 15 — 11–12 December 2026 and results."
+      "meta": "Serie A 2026-27 table: SS Lazio lead with 36 points, AS Roma 33, Inter Milan 33 — Donyell Malen is the top scorer with 13 goals; Matchweek 16 — 12–14 December 2026 and results."
     },
     {
       "id": "bundesliga",
@@ -923,9 +923,9 @@ const FALLBACK = {
       "short": "Bundesliga",
       "country": "Germany",
       "season": "2026-27",
-      "round": "Matchweek 12",
-      "next_round": "Matchweek 13 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 13",
+      "next_round": "Matchweek 14 — 12–13 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1050,13 +1050,13 @@ const FALLBACK = {
         {
           "pos": 11,
           "team": "Hamburger SV",
-          "p": 12,
+          "p": 13,
           "w": 5,
           "d": 1,
-          "l": 6,
-          "gf": 12,
-          "ga": 25,
-          "gd": -13,
+          "l": 7,
+          "gf": 13,
+          "ga": 28,
+          "gd": -15,
           "pts": 16
         },
         {
@@ -1110,14 +1110,14 @@ const FALLBACK = {
         {
           "pos": 16,
           "team": "FC Schalke 04",
-          "p": 12,
-          "w": 1,
+          "p": 13,
+          "w": 2,
           "d": 4,
           "l": 7,
-          "gf": 6,
-          "ga": 20,
-          "gd": -14,
-          "pts": 7
+          "gf": 9,
+          "ga": 21,
+          "gd": -12,
+          "pts": 10
         },
         {
           "pos": 17,
@@ -1196,7 +1196,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 27 points, FC Bayern Munich 26, Bayer 04 Leverkusen 25 — Patrik Schick is the top scorer with 13 goals; Matchweek 13 — 11–12 December 2026 and results."
+      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 27 points, FC Bayern Munich 26, Bayer 04 Leverkusen 25 — Patrik Schick is the top scorer with 13 goals; Matchweek 14 — 12–13 December 2026 and results."
     },
     {
       "id": "ligue-1",
@@ -1204,9 +1204,9 @@ const FALLBACK = {
       "short": "Ligue 1",
       "country": "France",
       "season": "2026-27",
-      "round": "Matchweek 13",
-      "next_round": "Matchweek 14 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 14",
+      "next_round": "Matchweek 15 — 12–13 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1330,6 +1330,18 @@ const FALLBACK = {
         },
         {
           "pos": 11,
+          "team": "Toulouse FC",
+          "p": 14,
+          "w": 4,
+          "d": 6,
+          "l": 4,
+          "gf": 20,
+          "ga": 20,
+          "gd": 0,
+          "pts": 18
+        },
+        {
+          "pos": 12,
           "team": "RC Lens",
           "p": 13,
           "w": 5,
@@ -1338,18 +1350,6 @@ const FALLBACK = {
           "gf": 23,
           "ga": 19,
           "gd": 4,
-          "pts": 17
-        },
-        {
-          "pos": 12,
-          "team": "Toulouse FC",
-          "p": 13,
-          "w": 4,
-          "d": 5,
-          "l": 4,
-          "gf": 19,
-          "ga": 19,
-          "gd": 0,
           "pts": 17
         },
         {
@@ -1379,14 +1379,14 @@ const FALLBACK = {
         {
           "pos": 15,
           "team": "AJ Auxerre",
-          "p": 13,
+          "p": 14,
           "w": 3,
-          "d": 3,
+          "d": 4,
           "l": 7,
-          "gf": 15,
-          "ga": 28,
+          "gf": 16,
+          "ga": 29,
           "gd": -13,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 16,
@@ -1477,7 +1477,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 32 points, Olympique de Marseille 24, Paris FC 24 — Esteban Lepaul is the top scorer with 11 goals; Matchweek 14 — 11–12 December 2026 and results."
+      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 32 points, Olympique de Marseille 24, Paris FC 24 — Esteban Lepaul is the top scorer with 11 goals; Matchweek 15 — 12–13 December 2026 and results."
     },
     {
       "id": "botola",
@@ -1740,192 +1740,7 @@ const FALLBACK = {
   ],
   "fixtures": {
     "live": [],
-    "today": [],
-    "tomorrow": [
-      {
-        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
-        "home": "Rayo Vallecano",
-        "away": "Athletic Bilbao",
-        "league": "la-liga",
-        "league_name": "La Liga",
-        "date": "2026-12-09",
-        "source": "ESPN (site.api.espn.com) — 9 December 2026",
-        "venue": "Estadio de Vallecas",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "19:00"
-      }
-    ],
-    "upcoming": [
-      {
-        "id": "codm-rcaz-2026-11-27",
-        "home": "CODM Meknès",
-        "away": "RCA Zemamra",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "scheduled",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "usat-mat-2026-11-27",
-        "home": "US Amal Tiznit",
-        "away": "MA Tétouan",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "scheduled",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "uts-kacm-2026-11-27",
-        "home": "Union Touarga",
-        "away": "Kawkab Marrakech",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "scheduled",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "irt-husa-2026-11-27",
-        "home": "IR Tanger",
-        "away": "Hassania Agadir",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "scheduled",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "wydad-far-2026-11-27",
-        "home": "Wydad AC",
-        "away": "AS FAR",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "postponed",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "berkane-fus-2026-11-27",
-        "home": "RS Berkane",
-        "away": "FUS Rabat",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "postponed",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "dhj-mas-2026-11-27",
-        "home": "DH Jadida",
-        "away": "Maghreb AS",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "postponed",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "temara-raja-2026-11-27",
-        "home": "WS Témara",
-        "away": "Raja CA",
-        "league": "botola",
-        "league_name": "Botola Pro",
-        "date": "2026-11-27",
-        "time": "TBC",
-        "status": "postponed",
-        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
-        "venue": "To be confirmed",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
-        "home": "Rayo Vallecano",
-        "away": "Athletic Bilbao",
-        "league": "la-liga",
-        "league_name": "La Liga",
-        "date": "2026-12-09",
-        "source": "ESPN (site.api.espn.com) — 9 December 2026",
-        "venue": "Estadio de Vallecas",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "19:00"
-      },
-      {
-        "id": "hamburg-schalke-04-2026-12-11",
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "league": "bundesliga",
-        "league_name": "Bundesliga",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 December 2026",
-        "venue": "Volksparkstadion",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "19:30"
-      },
-      {
-        "id": "udinese-frosinone-2026-12-11",
-        "home": "Udinese Calcio",
-        "away": "Frosinone Calcio",
-        "league": "serie-a",
-        "league_name": "Serie A",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 December 2026",
-        "venue": "Stadio Friuli",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "19:45"
-      },
-      {
-        "id": "auxerre-toulouse-2026-12-11",
-        "home": "AJ Auxerre",
-        "away": "Toulouse FC",
-        "league": "ligue-1",
-        "league_name": "Ligue 1",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 December 2026",
-        "venue": "Stade de l'Abbé-Deschamps",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "19:45"
-      },
-      {
-        "id": "elche-cf-sevilla-2026-12-11",
-        "home": "Elche CF",
-        "away": "Sevilla FC",
-        "league": "la-liga",
-        "league_name": "La Liga",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 December 2026",
-        "venue": "Estadio Martínez Valero",
-        "channel": "beIN Sports",
-        "status": "scheduled",
-        "time": "20:00"
-      },
+    "today": [
       {
         "id": "levante-alaves-2026-12-12",
         "home": "Levante UD",
@@ -2200,7 +2015,1163 @@ const FALLBACK = {
         "time": "20:00"
       }
     ],
+    "tomorrow": [
+      {
+        "id": "lazio-roma-2026-12-13",
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Olimpico",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "11:30"
+      },
+      {
+        "id": "atletico-madrid-valencia-2026-12-13",
+        "home": "Atlético Madrid",
+        "away": "Valencia CF",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Riyadh Air Metropolitano",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "13:00"
+      },
+      {
+        "id": "arsenal-bournemouth-2026-12-13",
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Emirates Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "brighton-everton-2026-12-13",
+        "home": "Brighton & Hove Albion",
+        "away": "Everton",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "American Express Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "sunderland-nottingham-forest-2026-12-13",
+        "home": "Sunderland",
+        "away": "Nottingham Forest",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stadium of Light",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "inter-milan-torino-2026-12-13",
+        "home": "Inter Milan",
+        "away": "Torino FC",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "San Siro",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "lorient-lille-2026-12-13",
+        "home": "FC Lorient",
+        "away": "Lille OSC",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stade du Moustoir - Yves Allainmat",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "mainz-freiburg-2026-12-13",
+        "home": "1. FSV Mainz 05",
+        "away": "SC Freiburg",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "MEWA ARENA",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "deportivo-la-coruna-athletic-bilbao-2026-12-13",
+        "home": "Deportivo La Coruña",
+        "away": "Athletic Bilbao",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Riazor",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:15"
+      },
+      {
+        "id": "rennes-monaco-2026-12-13",
+        "home": "Stade Rennais",
+        "away": "AS Monaco",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Roazhon Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:15"
+      },
+      {
+        "id": "coventry-city-aston-villa-2026-12-13",
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Coventry Building Society Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:30"
+      },
+      {
+        "id": "hoffenheim-bayern-munich-2026-12-13",
+        "home": "TSG Hoffenheim",
+        "away": "FC Bayern Munich",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "PreZero Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:30"
+      },
+      {
+        "id": "parma-fiorentina-2026-12-13",
+        "home": "Parma Calcio",
+        "away": "ACF Fiorentina",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Ennio Tardini",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:00"
+      },
+      {
+        "id": "real-sociedad-getafe-2026-12-13",
+        "home": "Real Sociedad",
+        "away": "Getafe CF",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Reale Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "werder-bremen-bayer-leverkusen-2026-12-13",
+        "home": "SV Werder Bremen",
+        "away": "Bayer 04 Leverkusen",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Weserstadion",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "18:30"
+      },
+      {
+        "id": "crystal-palace-manchester-united-2026-12-13",
+        "home": "Crystal Palace",
+        "away": "Manchester United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Selhurst Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:00"
+      },
+      {
+        "id": "napoli-ac-milan-2026-12-13",
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stadio Diego Armando Maradona",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "lyon-marseille-2026-12-13",
+        "home": "Olympique Lyonnais",
+        "away": "Olympique de Marseille",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Groupama Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "real-madrid-osasuna-2026-12-13",
+        "home": "Real Madrid",
+        "away": "CA Osasuna",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Santiago Bernabéu",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      }
+    ],
+    "upcoming": [
+      {
+        "id": "codm-rcaz-2026-11-27",
+        "home": "CODM Meknès",
+        "away": "RCA Zemamra",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "scheduled",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "usat-mat-2026-11-27",
+        "home": "US Amal Tiznit",
+        "away": "MA Tétouan",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "scheduled",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "uts-kacm-2026-11-27",
+        "home": "Union Touarga",
+        "away": "Kawkab Marrakech",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "scheduled",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "irt-husa-2026-11-27",
+        "home": "IR Tanger",
+        "away": "Hassania Agadir",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "scheduled",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "wydad-far-2026-11-27",
+        "home": "Wydad AC",
+        "away": "AS FAR",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "postponed",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "berkane-fus-2026-11-27",
+        "home": "RS Berkane",
+        "away": "FUS Rabat",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "postponed",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "dhj-mas-2026-11-27",
+        "home": "DH Jadida",
+        "away": "Maghreb AS",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "postponed",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "temara-raja-2026-11-27",
+        "home": "WS Témara",
+        "away": "Raja CA",
+        "league": "botola",
+        "league_name": "Botola Pro",
+        "date": "2026-11-27",
+        "time": "TBC",
+        "status": "postponed",
+        "source": "LNFP via h24info.ma (9 November 2026) — resumes 27 November; exact kick-off times TBC",
+        "venue": "To be confirmed",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "levante-alaves-2026-12-12",
+        "home": "Levante UD",
+        "away": "Deportivo Alavés",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Estadi Ciutat de València",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "13:00"
+      },
+      {
+        "id": "cagliari-venezia-2026-12-12",
+        "home": "Cagliari Calcio",
+        "away": "Venezia FC",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Unipol Domus",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "borussia-dortmund-augsburg-2026-12-12",
+        "home": "Borussia Dortmund",
+        "away": "FC Augsburg",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Signal Iduna Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "koln-rb-leipzig-2026-12-12",
+        "home": "1. FC Köln",
+        "away": "RB Leipzig",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "RheinEnergieStadion",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "paderborn-elversberg-2026-12-12",
+        "home": "SC Paderborn 07",
+        "away": "SV Elversberg",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Home Deluxe Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "stuttgart-union-berlin-2026-12-12",
+        "home": "VfB Stuttgart",
+        "away": "1. FC Union Berlin",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "MHPArena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "fulham-brentford-2026-12-12",
+        "home": "Fulham",
+        "away": "Brentford",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Craven Cottage",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "ipswich-town-newcastle-united-2026-12-12",
+        "home": "Ipswich Town",
+        "away": "Newcastle United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Portman Road",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "liverpool-leeds-united-2026-12-12",
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Anfield",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "villarreal-rayo-vallecano-2026-12-12",
+        "home": "Villarreal CF",
+        "away": "Rayo Vallecano",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Estadio de la Cerámica",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:15"
+      },
+      {
+        "id": "psg-paris-fc-2026-12-12",
+        "home": "Paris Saint-Germain",
+        "away": "Paris FC",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Parc des Princes",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:15"
+      },
+      {
+        "id": "lecce-sassuolo-2026-12-12",
+        "home": "US Lecce",
+        "away": "US Sassuolo Calcio",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Via Del Mare",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:00"
+      },
+      {
+        "id": "manchester-city-chelsea-2026-12-12",
+        "home": "Manchester City",
+        "away": "Chelsea",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Etihad Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "malaga-barcelona-2026-12-12",
+        "home": "Málaga CF",
+        "away": "FC Barcelona",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "La Rosaleda",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "borussia-monchengladbach-eintracht-frankfurt-2026-12-12",
+        "home": "Borussia Mönchengladbach",
+        "away": "Eintracht Frankfurt",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "BORUSSIA-PARK",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "como-bologna-2026-12-12",
+        "home": "Como 1907",
+        "away": "Bologna FC",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Giuseppe Sinigaglia",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "angers-strasbourg-2026-12-12",
+        "home": "Angers SCO",
+        "away": "RC Strasbourg Alsace",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Stade Raymond Kopa",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "brest-troyes-2026-12-12",
+        "home": "Brest",
+        "away": "ESTAC Troyes",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Stade Francis-Le Blé",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "le-havre-le-mans-2026-12-12",
+        "home": "Le Havre AC",
+        "away": "Le Mans FC",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Stade Océane",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "nice-lens-2026-12-12",
+        "home": "OGC Nice",
+        "away": "RC Lens",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Allianz Riviera",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "real-betis-racing-santander-2026-12-12",
+        "home": "Real Betis",
+        "away": "Racing Santander",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 December 2026",
+        "venue": "Estadio La Cartuja",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      },
+      {
+        "id": "lazio-roma-2026-12-13",
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Olimpico",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "11:30"
+      },
+      {
+        "id": "atletico-madrid-valencia-2026-12-13",
+        "home": "Atlético Madrid",
+        "away": "Valencia CF",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Riyadh Air Metropolitano",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "13:00"
+      },
+      {
+        "id": "arsenal-bournemouth-2026-12-13",
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Emirates Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "brighton-everton-2026-12-13",
+        "home": "Brighton & Hove Albion",
+        "away": "Everton",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "American Express Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "sunderland-nottingham-forest-2026-12-13",
+        "home": "Sunderland",
+        "away": "Nottingham Forest",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stadium of Light",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "inter-milan-torino-2026-12-13",
+        "home": "Inter Milan",
+        "away": "Torino FC",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "San Siro",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "lorient-lille-2026-12-13",
+        "home": "FC Lorient",
+        "away": "Lille OSC",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stade du Moustoir - Yves Allainmat",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "mainz-freiburg-2026-12-13",
+        "home": "1. FSV Mainz 05",
+        "away": "SC Freiburg",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "MEWA ARENA",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:30"
+      },
+      {
+        "id": "deportivo-la-coruna-athletic-bilbao-2026-12-13",
+        "home": "Deportivo La Coruña",
+        "away": "Athletic Bilbao",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Riazor",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:15"
+      },
+      {
+        "id": "rennes-monaco-2026-12-13",
+        "home": "Stade Rennais",
+        "away": "AS Monaco",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Roazhon Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:15"
+      },
+      {
+        "id": "coventry-city-aston-villa-2026-12-13",
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Coventry Building Society Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:30"
+      },
+      {
+        "id": "hoffenheim-bayern-munich-2026-12-13",
+        "home": "TSG Hoffenheim",
+        "away": "FC Bayern Munich",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "PreZero Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:30"
+      },
+      {
+        "id": "parma-fiorentina-2026-12-13",
+        "home": "Parma Calcio",
+        "away": "ACF Fiorentina",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Ennio Tardini",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:00"
+      },
+      {
+        "id": "real-sociedad-getafe-2026-12-13",
+        "home": "Real Sociedad",
+        "away": "Getafe CF",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Reale Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "werder-bremen-bayer-leverkusen-2026-12-13",
+        "home": "SV Werder Bremen",
+        "away": "Bayer 04 Leverkusen",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Weserstadion",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "18:30"
+      },
+      {
+        "id": "crystal-palace-manchester-united-2026-12-13",
+        "home": "Crystal Palace",
+        "away": "Manchester United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Selhurst Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:00"
+      },
+      {
+        "id": "napoli-ac-milan-2026-12-13",
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Stadio Diego Armando Maradona",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "lyon-marseille-2026-12-13",
+        "home": "Olympique Lyonnais",
+        "away": "Olympique de Marseille",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Groupama Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "real-madrid-osasuna-2026-12-13",
+        "home": "Real Madrid",
+        "away": "CA Osasuna",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 December 2026",
+        "venue": "Santiago Bernabéu",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      },
+      {
+        "id": "atalanta-genoa-2026-12-14",
+        "home": "Atalanta BC",
+        "away": "Genoa CFC",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 December 2026",
+        "venue": "New Balance Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "juventus-monza-2026-12-14",
+        "home": "Juventus FC",
+        "away": "AC Monza",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 December 2026",
+        "venue": "Allianz Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:45"
+      },
+      {
+        "id": "hull-city-tottenham-hotspur-2026-12-14",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 December 2026",
+        "venue": "The MKM Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      },
+      {
+        "id": "espanyol-celta-vigo-2026-12-14",
+        "home": "RCD Espanyol",
+        "away": "Celta Vigo",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 December 2026",
+        "venue": "RCDE Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      }
+    ],
     "results": [
+      {
+        "id": "elche-cf-sevilla-2026-12-11",
+        "home": "Elche CF",
+        "away": "Sevilla FC",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 December 2026",
+        "venue": "Estadio Martínez Valero",
+        "channel": "beIN Sports",
+        "status": "finished",
+        "home_goals": 0,
+        "away_goals": 0,
+        "stats": {
+          "possession_home": 61,
+          "shots_home": 14,
+          "shots_on_target_home": 2,
+          "corners_home": 6,
+          "possession_away": 38,
+          "shots_away": 9,
+          "shots_on_target_away": 3,
+          "corners_away": 1,
+          "source": "ESPN (site.api.espn.com) — 11 December 2026"
+        }
+      },
+      {
+        "id": "udinese-frosinone-2026-12-11",
+        "home": "Udinese Calcio",
+        "away": "Frosinone Calcio",
+        "league": "serie-a",
+        "league_name": "Serie A",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 December 2026",
+        "venue": "Stadio Friuli",
+        "channel": "beIN Sports",
+        "status": "finished",
+        "home_goals": 2,
+        "away_goals": 3,
+        "stats": {
+          "possession_home": 53,
+          "shots_home": 19,
+          "shots_on_target_home": 5,
+          "corners_home": 6,
+          "possession_away": 46,
+          "shots_away": 19,
+          "shots_on_target_away": 11,
+          "corners_away": 6,
+          "source": "ESPN (site.api.espn.com) — 11 December 2026"
+        },
+        "events": [
+          {
+            "minute": "3",
+            "team": "Frosinone Calcio",
+            "player": "Farès Ghedjemis",
+            "type": "Goal"
+          },
+          {
+            "minute": "10",
+            "team": "Frosinone Calcio",
+            "player": "Romano Schmid",
+            "type": "Goal"
+          },
+          {
+            "minute": "32",
+            "team": "Udinese Calcio",
+            "player": "James Abankwah",
+            "type": "Goal"
+          },
+          {
+            "minute": "75",
+            "team": "Udinese Calcio",
+            "player": "Nicolò Zaniolo",
+            "type": "Goal"
+          },
+          {
+            "minute": "90+3",
+            "team": "Frosinone Calcio",
+            "player": "Ilario Monterisi",
+            "type": "Goal"
+          }
+        ]
+      },
+      {
+        "id": "hamburg-schalke-04-2026-12-11",
+        "home": "Hamburger SV",
+        "away": "FC Schalke 04",
+        "league": "bundesliga",
+        "league_name": "Bundesliga",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 December 2026",
+        "venue": "Volksparkstadion",
+        "channel": "beIN Sports",
+        "status": "finished",
+        "home_goals": 1,
+        "away_goals": 3,
+        "stats": {
+          "possession_home": 64,
+          "shots_home": 15,
+          "shots_on_target_home": 7,
+          "corners_home": 7,
+          "possession_away": 35,
+          "shots_away": 8,
+          "shots_on_target_away": 3,
+          "corners_away": 1,
+          "source": "ESPN (site.api.espn.com) — 11 December 2026"
+        },
+        "events": [
+          {
+            "minute": "10",
+            "team": "FC Schalke 04",
+            "player": "Kenan Karaman",
+            "type": "Goal"
+          },
+          {
+            "minute": "11",
+            "team": "FC Schalke 04",
+            "player": "Moussa Sylla",
+            "type": "Goal"
+          },
+          {
+            "minute": "45+4",
+            "team": "FC Schalke 04",
+            "player": "Hwang Hee-Chan",
+            "type": "Goal"
+          },
+          {
+            "minute": "83",
+            "team": "Hamburger SV",
+            "player": "Sebastiaan Bornauw",
+            "type": "Goal"
+          }
+        ]
+      },
+      {
+        "id": "auxerre-toulouse-2026-12-11",
+        "home": "AJ Auxerre",
+        "away": "Toulouse FC",
+        "league": "ligue-1",
+        "league_name": "Ligue 1",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 December 2026",
+        "venue": "Stade de l'Abbé-Deschamps",
+        "channel": "beIN Sports",
+        "status": "finished",
+        "home_goals": 1,
+        "away_goals": 1,
+        "stats": {
+          "possession_home": 45,
+          "shots_home": 10,
+          "shots_on_target_home": 3,
+          "corners_home": 4,
+          "possession_away": 54,
+          "shots_away": 16,
+          "shots_on_target_away": 5,
+          "corners_away": 8,
+          "source": "ESPN (site.api.espn.com) — 11 December 2026"
+        },
+        "events": [
+          {
+            "minute": "49",
+            "team": "Toulouse FC",
+            "player": "Ismail Diallo",
+            "type": "Goal"
+          },
+          {
+            "minute": "79",
+            "team": "AJ Auxerre",
+            "player": "Christ Tapé",
+            "type": "Goal"
+          }
+        ]
+      },
+      {
+        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
+        "home": "Rayo Vallecano",
+        "away": "Athletic Bilbao",
+        "league": "la-liga",
+        "league_name": "La Liga",
+        "date": "2026-12-09",
+        "source": "ESPN (site.api.espn.com) — 9 December 2026",
+        "venue": "Estadio de Vallecas",
+        "channel": "beIN Sports",
+        "status": "finished",
+        "home_goals": 0,
+        "away_goals": 5,
+        "stats": {
+          "possession_home": 49,
+          "shots_home": 15,
+          "shots_on_target_home": 6,
+          "corners_home": 3,
+          "possession_away": 50,
+          "shots_away": 9,
+          "shots_on_target_away": 6,
+          "corners_away": 7,
+          "source": "ESPN (site.api.espn.com) — 9 December 2026"
+        },
+        "events": [
+          {
+            "minute": "37",
+            "team": "Athletic Bilbao",
+            "player": "Beñat Gerenabarrena",
+            "type": "Goal"
+          },
+          {
+            "minute": "45+2",
+            "team": "Athletic Bilbao",
+            "player": "Oihan Sancet",
+            "type": "Goal"
+          },
+          {
+            "minute": "64",
+            "team": "Athletic Bilbao",
+            "player": "Iñigo Ruiz de Galarreta",
+            "type": "Goal"
+          },
+          {
+            "minute": "73",
+            "team": "Athletic Bilbao",
+            "player": "Aymeric Laporte",
+            "type": "Goal"
+          },
+          {
+            "minute": "90+2",
+            "team": "Athletic Bilbao",
+            "player": "Álex Berenguer",
+            "type": "Goal"
+          }
+        ]
+      },
       {
         "id": "sevilla-malaga-2026-12-07",
         "home": "Sevilla FC",
@@ -4672,225 +5643,6 @@ const FALLBACK = {
             "minute": "75",
             "team": "Aston Villa",
             "player": "Brian Madjo",
-            "type": "Goal"
-          }
-        ]
-      },
-      {
-        "id": "brentford-arsenal-2026-12-02",
-        "home": "Brentford",
-        "away": "Arsenal",
-        "league": "premier-league",
-        "league_name": "Premier League",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 December 2026",
-        "venue": "Gtech Community Stadium",
-        "channel": "beIN Sports",
-        "status": "finished",
-        "home_goals": 1,
-        "away_goals": 1,
-        "stats": {
-          "possession_home": 50,
-          "shots_home": 13,
-          "shots_on_target_home": 4,
-          "corners_home": 3,
-          "possession_away": 50,
-          "shots_away": 17,
-          "shots_on_target_away": 6,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 2 December 2026"
-        },
-        "events": [
-          {
-            "minute": "29",
-            "team": "Arsenal",
-            "player": "Eberechi Eze",
-            "type": "Goal"
-          },
-          {
-            "minute": "88",
-            "team": "Brentford",
-            "player": "Dango Ouattara",
-            "type": "Goal"
-          }
-        ]
-      },
-      {
-        "id": "newcastle-united-manchester-united-2026-12-02",
-        "home": "Newcastle United",
-        "away": "Manchester United",
-        "league": "premier-league",
-        "league_name": "Premier League",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 December 2026",
-        "venue": "St. James' Park",
-        "channel": "beIN Sports",
-        "status": "finished",
-        "home_goals": 2,
-        "away_goals": 1,
-        "stats": {
-          "possession_home": 40,
-          "shots_home": 12,
-          "shots_on_target_home": 5,
-          "corners_home": 4,
-          "possession_away": 59,
-          "shots_away": 13,
-          "shots_on_target_away": 3,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 2 December 2026"
-        },
-        "events": [
-          {
-            "minute": "30",
-            "team": "Newcastle United",
-            "player": "Harvey Barnes",
-            "type": "Goal"
-          },
-          {
-            "minute": "85",
-            "team": "Newcastle United",
-            "player": "Harvey Barnes",
-            "type": "Goal"
-          },
-          {
-            "minute": "88",
-            "team": "Manchester United",
-            "player": "Luke Shaw",
-            "type": "Goal"
-          }
-        ]
-      },
-      {
-        "id": "real-sociedad-real-madrid-2026-12-02",
-        "home": "Real Sociedad",
-        "away": "Real Madrid",
-        "league": "la-liga",
-        "league_name": "La Liga",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 December 2026",
-        "venue": "Reale Arena",
-        "channel": "beIN Sports",
-        "status": "finished",
-        "home_goals": 0,
-        "away_goals": 4,
-        "stats": {
-          "possession_home": 43,
-          "shots_home": 8,
-          "shots_on_target_home": 3,
-          "corners_home": 4,
-          "possession_away": 56,
-          "shots_away": 16,
-          "shots_on_target_away": 9,
-          "corners_away": 12,
-          "source": "ESPN (site.api.espn.com) — 2 December 2026"
-        },
-        "events": [
-          {
-            "minute": "51",
-            "team": "Real Madrid",
-            "player": "Eduardo Camavinga",
-            "type": "Goal"
-          },
-          {
-            "minute": "65",
-            "team": "Real Madrid",
-            "player": "Antonio Rüdiger",
-            "type": "Goal"
-          },
-          {
-            "minute": "71",
-            "team": "Real Madrid",
-            "player": "Arda Güler",
-            "type": "Goal"
-          },
-          {
-            "minute": "76",
-            "team": "Real Madrid",
-            "player": "Vinícius Júnior",
-            "type": "Goal"
-          }
-        ]
-      },
-      {
-        "id": "barcelona-atletico-madrid-2026-12-02",
-        "home": "FC Barcelona",
-        "away": "Atlético Madrid",
-        "league": "la-liga",
-        "league_name": "La Liga",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 December 2026",
-        "venue": "Spotify Camp Nou",
-        "channel": "beIN Sports",
-        "status": "finished",
-        "home_goals": 2,
-        "away_goals": 1,
-        "stats": {
-          "possession_home": 56,
-          "shots_home": 13,
-          "shots_on_target_home": 7,
-          "corners_home": 5,
-          "possession_away": 43,
-          "shots_away": 10,
-          "shots_on_target_away": 5,
-          "corners_away": 7,
-          "source": "ESPN (site.api.espn.com) — 2 December 2026"
-        },
-        "events": [
-          {
-            "minute": "27",
-            "team": "FC Barcelona",
-            "player": "Raphinha",
-            "type": "Goal"
-          },
-          {
-            "minute": "50",
-            "team": "FC Barcelona",
-            "player": "Lamine Yamal",
-            "type": "Goal"
-          },
-          {
-            "minute": "88",
-            "team": "Atlético Madrid",
-            "player": "Jonathan David",
-            "type": "Goal"
-          }
-        ]
-      },
-      {
-        "id": "coventry-city-ipswich-town-2026-12-01",
-        "home": "Coventry City",
-        "away": "Ipswich Town",
-        "league": "premier-league",
-        "league_name": "Premier League",
-        "date": "2026-12-01",
-        "source": "ESPN (site.api.espn.com) — 1 December 2026",
-        "venue": "Coventry Building Society Arena",
-        "channel": "beIN Sports",
-        "status": "finished",
-        "home_goals": 2,
-        "away_goals": 0,
-        "stats": {
-          "possession_home": 46,
-          "shots_home": 21,
-          "shots_on_target_home": 8,
-          "corners_home": 4,
-          "possession_away": 53,
-          "shots_away": 13,
-          "shots_on_target_away": 2,
-          "corners_away": 7,
-          "source": "ESPN (site.api.espn.com) — 1 December 2026"
-        },
-        "events": [
-          {
-            "minute": "42",
-            "team": "Coventry City",
-            "player": "Brandon Thomas-Asante",
-            "type": "Goal"
-          },
-          {
-            "minute": "88",
-            "team": "Coventry City",
-            "player": "Brandon Thomas-Asante",
             "type": "Goal"
           }
         ]

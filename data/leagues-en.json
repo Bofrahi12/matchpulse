@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "leagues": [
     {
       "id": "premier-league",
@@ -8,8 +8,8 @@
       "country": "England",
       "season": "2026-27",
       "round": "Matchweek 14",
-      "next_round": "Matchweek 15 — 12–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 15 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -304,7 +304,7 @@
           "goals": 5
         }
       ],
-      "meta": "Premier League 2026-27 table: Arsenal lead with 31 points, Manchester City 27, Liverpool 25 — Erling Haaland is the top scorer with 12 goals; Matchweek 15 — 12–12 December 2026 and results."
+      "meta": "Premier League 2026-27 table: Arsenal lead with 31 points, Manchester City 27, Liverpool 25 — Erling Haaland is the top scorer with 12 goals; Matchweek 15 — 12–14 December 2026 and results."
     },
     {
       "id": "la-liga",
@@ -313,8 +313,8 @@
       "country": "Spain",
       "season": "2026-27",
       "round": "Matchweek 16",
-      "next_round": "Matchweek 17 — 9–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 17 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -367,17 +367,29 @@
         {
           "pos": 5,
           "team": "Sevilla FC",
-          "p": 15,
+          "p": 16,
           "w": 7,
-          "d": 4,
+          "d": 5,
           "l": 4,
           "gf": 28,
           "ga": 23,
           "gd": 5,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 6,
+          "team": "Athletic Bilbao",
+          "p": 15,
+          "w": 6,
+          "d": 5,
+          "l": 4,
+          "gf": 25,
+          "ga": 16,
+          "gd": 9,
+          "pts": 23
+        },
+        {
+          "pos": 7,
           "team": "Real Sociedad",
           "p": 16,
           "w": 7,
@@ -389,7 +401,7 @@
           "pts": 22
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Villarreal CF",
           "p": 15,
           "w": 6,
@@ -399,18 +411,6 @@
           "ga": 20,
           "gd": 4,
           "pts": 21
-        },
-        {
-          "pos": 8,
-          "team": "Athletic Bilbao",
-          "p": 14,
-          "w": 5,
-          "d": 5,
-          "l": 4,
-          "gf": 20,
-          "ga": 16,
-          "gd": 4,
-          "pts": 20
         },
         {
           "pos": 9,
@@ -463,13 +463,13 @@
         {
           "pos": 13,
           "team": "Rayo Vallecano",
-          "p": 14,
+          "p": 15,
           "w": 5,
           "d": 3,
-          "l": 6,
+          "l": 7,
           "gf": 18,
-          "ga": 23,
-          "gd": -5,
+          "ga": 28,
+          "gd": -10,
           "pts": 18
         },
         {
@@ -535,14 +535,14 @@
         {
           "pos": 19,
           "team": "Elche CF",
-          "p": 15,
+          "p": 16,
           "w": 2,
-          "d": 5,
+          "d": 6,
           "l": 8,
           "gf": 17,
           "ga": 26,
           "gd": -9,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 20,
@@ -609,7 +609,7 @@
           "goals": 7
         }
       ],
-      "meta": "La Liga 2026-27 table: FC Barcelona lead with 45 points, Real Madrid 37, Atlético Madrid 34 — Raphinha is the top scorer with 21 goals; Matchweek 17 — 9–12 December 2026 and results."
+      "meta": "La Liga 2026-27 table: FC Barcelona lead with 45 points, Real Madrid 37, Atlético Madrid 34 — Raphinha is the top scorer with 21 goals; Matchweek 17 — 12–14 December 2026 and results."
     },
     {
       "id": "serie-a",
@@ -617,9 +617,9 @@
       "short": "Serie A",
       "country": "Italy",
       "season": "2026-27",
-      "round": "Matchweek 14",
-      "next_round": "Matchweek 15 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 15",
+      "next_round": "Matchweek 16 — 12–14 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -684,14 +684,14 @@
         {
           "pos": 6,
           "team": "Frosinone Calcio",
-          "p": 14,
-          "w": 7,
+          "p": 15,
+          "w": 8,
           "d": 3,
           "l": 4,
-          "gf": 32,
-          "ga": 24,
-          "gd": 8,
-          "pts": 24
+          "gf": 35,
+          "ga": 26,
+          "gd": 9,
+          "pts": 27
         },
         {
           "pos": 7,
@@ -840,13 +840,13 @@
         {
           "pos": 19,
           "team": "Udinese Calcio",
-          "p": 14,
+          "p": 15,
           "w": 2,
           "d": 3,
-          "l": 9,
-          "gf": 14,
-          "ga": 30,
-          "gd": -16,
+          "l": 10,
+          "gf": 16,
+          "ga": 33,
+          "gd": -17,
           "pts": 9
         },
         {
@@ -914,7 +914,7 @@
           "goals": 6
         }
       ],
-      "meta": "Serie A 2026-27 table: SS Lazio lead with 36 points, AS Roma 33, Inter Milan 33 — Donyell Malen is the top scorer with 13 goals; Matchweek 15 — 11–12 December 2026 and results."
+      "meta": "Serie A 2026-27 table: SS Lazio lead with 36 points, AS Roma 33, Inter Milan 33 — Donyell Malen is the top scorer with 13 goals; Matchweek 16 — 12–14 December 2026 and results."
     },
     {
       "id": "bundesliga",
@@ -922,9 +922,9 @@
       "short": "Bundesliga",
       "country": "Germany",
       "season": "2026-27",
-      "round": "Matchweek 12",
-      "next_round": "Matchweek 13 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 13",
+      "next_round": "Matchweek 14 — 12–13 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1049,13 +1049,13 @@
         {
           "pos": 11,
           "team": "Hamburger SV",
-          "p": 12,
+          "p": 13,
           "w": 5,
           "d": 1,
-          "l": 6,
-          "gf": 12,
-          "ga": 25,
-          "gd": -13,
+          "l": 7,
+          "gf": 13,
+          "ga": 28,
+          "gd": -15,
           "pts": 16
         },
         {
@@ -1109,14 +1109,14 @@
         {
           "pos": 16,
           "team": "FC Schalke 04",
-          "p": 12,
-          "w": 1,
+          "p": 13,
+          "w": 2,
           "d": 4,
           "l": 7,
-          "gf": 6,
-          "ga": 20,
-          "gd": -14,
-          "pts": 7
+          "gf": 9,
+          "ga": 21,
+          "gd": -12,
+          "pts": 10
         },
         {
           "pos": 17,
@@ -1195,7 +1195,7 @@
           "goals": 6
         }
       ],
-      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 27 points, FC Bayern Munich 26, Bayer 04 Leverkusen 25 — Patrik Schick is the top scorer with 13 goals; Matchweek 13 — 11–12 December 2026 and results."
+      "meta": "Bundesliga 2026-27 table: Borussia Dortmund lead with 27 points, FC Bayern Munich 26, Bayer 04 Leverkusen 25 — Patrik Schick is the top scorer with 13 goals; Matchweek 14 — 12–13 December 2026 and results."
     },
     {
       "id": "ligue-1",
@@ -1203,9 +1203,9 @@
       "short": "Ligue 1",
       "country": "France",
       "season": "2026-27",
-      "round": "Matchweek 13",
-      "next_round": "Matchweek 14 — 11–12 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Tuesday 8 December 2026 — Top scorers: ESPN",
+      "round": "Matchweek 14",
+      "next_round": "Matchweek 15 — 12–13 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 12 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1329,6 +1329,18 @@
         },
         {
           "pos": 11,
+          "team": "Toulouse FC",
+          "p": 14,
+          "w": 4,
+          "d": 6,
+          "l": 4,
+          "gf": 20,
+          "ga": 20,
+          "gd": 0,
+          "pts": 18
+        },
+        {
+          "pos": 12,
           "team": "RC Lens",
           "p": 13,
           "w": 5,
@@ -1337,18 +1349,6 @@
           "gf": 23,
           "ga": 19,
           "gd": 4,
-          "pts": 17
-        },
-        {
-          "pos": 12,
-          "team": "Toulouse FC",
-          "p": 13,
-          "w": 4,
-          "d": 5,
-          "l": 4,
-          "gf": 19,
-          "ga": 19,
-          "gd": 0,
           "pts": 17
         },
         {
@@ -1378,14 +1378,14 @@
         {
           "pos": 15,
           "team": "AJ Auxerre",
-          "p": 13,
+          "p": 14,
           "w": 3,
-          "d": 3,
+          "d": 4,
           "l": 7,
-          "gf": 15,
-          "ga": 28,
+          "gf": 16,
+          "ga": 29,
           "gd": -13,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 16,
@@ -1476,7 +1476,7 @@
           "goals": 6
         }
       ],
-      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 32 points, Olympique de Marseille 24, Paris FC 24 — Esteban Lepaul is the top scorer with 11 goals; Matchweek 14 — 11–12 December 2026 and results."
+      "meta": "Ligue 1 2026-27 table: Paris Saint-Germain lead with 32 points, Olympique de Marseille 24, Paris FC 24 — Esteban Lepaul is the top scorer with 11 goals; Matchweek 15 — 12–13 December 2026 and results."
     },
     {
       "id": "botola",
@@ -1737,5 +1737,5 @@
       "meta": "Botola Pro 2026-27 table: Kawkab Marrakech lead with 16 points, CODM Meknès 14, Wydad AC 14 — Imad Riahi is the top scorer with 6 goals; Round 8 — resumes Friday 27 November 2026 (LNFP decision); matches of clubs in African competitions postponed further and results."
     }
   ],
-  "note": "Full tables verified for every league (last checked Tuesday 8 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
+  "note": "Full tables verified for every league (last checked Saturday 12 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
 }
