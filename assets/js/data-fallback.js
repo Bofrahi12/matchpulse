@@ -1,6 +1,6 @@
-/* MatchPulse — verified fallback data (Thursday 24 December 2026), used only if data/*.json cannot be loaded */
+/* MatchPulse — verified fallback data (Saturday 26 December 2026), used only if data/*.json cannot be loaded */
 const FALLBACK = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "leagues": [
     {
       "id": "premier-league",
@@ -9,8 +9,8 @@ const FALLBACK = {
       "country": "England",
       "season": "2026-27",
       "round": "Matchweek 16",
-      "next_round": "Matchweek 17 — 26–27 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 17 — 26–30 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -305,7 +305,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "Premier League 2026-27 table: Arsenal lead with 37 points, Manchester City 31, Brighton & Hove Albion 30 — Erling Haaland is the top scorer with 15 goals; Matchweek 17 — 26–27 December 2026 and results."
+      "meta": "Premier League 2026-27 table: Arsenal lead with 37 points, Manchester City 31, Brighton & Hove Albion 30 — Erling Haaland is the top scorer with 15 goals; Matchweek 17 — 26–30 December 2026 and results."
     },
     {
       "id": "la-liga",
@@ -315,7 +315,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "Matchweek 18",
       "next_round": "Matchweek 19 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -620,7 +620,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "Matchweek 16",
       "next_round": "Matchweek 17 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -925,7 +925,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "Matchweek 14",
       "next_round": "Matchweek 15 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1206,7 +1206,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "Matchweek 14",
       "next_round": "Matchweek 15 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1740,8 +1740,140 @@ const FALLBACK = {
   ],
   "fixtures": {
     "live": [],
-    "today": [],
-    "tomorrow": [],
+    "today": [
+      {
+        "id": "aston-villa-leeds-united-2026-12-26",
+        "home": "Aston Villa",
+        "away": "Leeds United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "Villa Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "12:30"
+      },
+      {
+        "id": "everton-sunderland-2026-12-26",
+        "home": "Everton",
+        "away": "Sunderland",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "Hill Dickinson Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "fulham-brighton-2026-12-26",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "Craven Cottage",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "ipswich-town-brentford-2026-12-26",
+        "home": "Ipswich Town",
+        "away": "Brentford",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "Portman Road",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "tottenham-hotspur-bournemouth-2026-12-26",
+        "home": "Tottenham Hotspur",
+        "away": "Bournemouth",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "Tottenham Hotspur Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "15:00"
+      },
+      {
+        "id": "hull-city-liverpool-2026-12-26",
+        "home": "Hull City",
+        "away": "Liverpool",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "The MKM Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "17:30"
+      },
+      {
+        "id": "newcastle-united-manchester-city-2026-12-26",
+        "home": "Newcastle United",
+        "away": "Manchester City",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 December 2026",
+        "venue": "St. James' Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:00"
+      }
+    ],
+    "tomorrow": [
+      {
+        "id": "coventry-city-chelsea-2026-12-27",
+        "home": "Coventry City",
+        "away": "Chelsea",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 December 2026",
+        "venue": "Coventry Building Society Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "14:00"
+      },
+      {
+        "id": "manchester-united-nottingham-forest-2026-12-27",
+        "home": "Manchester United",
+        "away": "Nottingham Forest",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 December 2026",
+        "venue": "Old Trafford",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "16:30"
+      },
+      {
+        "id": "crystal-palace-arsenal-2026-12-27",
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 December 2026",
+        "venue": "Selhurst Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:00"
+      }
+    ],
     "upcoming": [
       {
         "id": "codm-rcaz-2026-11-27",
@@ -1976,6 +2108,136 @@ const FALLBACK = {
         "channel": "beIN Sports",
         "status": "scheduled",
         "time": "19:00"
+      },
+      {
+        "id": "hull-city-leeds-united-2026-12-29",
+        "home": "Hull City",
+        "away": "Leeds United",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 December 2026",
+        "venue": "The MKM Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "tottenham-hotspur-brighton-2026-12-29",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 December 2026",
+        "venue": "Tottenham Hotspur Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "everton-manchester-city-2026-12-29",
+        "home": "Everton",
+        "away": "Manchester City",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 December 2026",
+        "venue": "Hill Dickinson Stadium",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:15"
+      },
+      {
+        "id": "coventry-city-brentford-2026-12-30",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Coventry Building Society Arena",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "crystal-palace-bournemouth-2026-12-30",
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Selhurst Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "fulham-arsenal-2026-12-30",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Craven Cottage",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "manchester-united-sunderland-2026-12-30",
+        "home": "Manchester United",
+        "away": "Sunderland",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Old Trafford",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "newcastle-united-nottingham-forest-2026-12-30",
+        "home": "Newcastle United",
+        "away": "Nottingham Forest",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "St. James' Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "19:30"
+      },
+      {
+        "id": "aston-villa-liverpool-2026-12-30",
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Villa Park",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:15"
+      },
+      {
+        "id": "ipswich-town-chelsea-2026-12-30",
+        "home": "Ipswich Town",
+        "away": "Chelsea",
+        "league": "premier-league",
+        "league_name": "Premier League",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 December 2026",
+        "venue": "Portman Road",
+        "channel": "beIN Sports",
+        "status": "scheduled",
+        "time": "20:15"
       }
     ],
     "results": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "leagues": [
     {
       "id": "premier-league",
@@ -8,8 +8,8 @@
       "country": "England",
       "season": "2026-27",
       "round": "Matchweek 16",
-      "next_round": "Matchweek 17 — 26–27 December 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "next_round": "Matchweek 17 — 26–30 December 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -304,7 +304,7 @@
           "goals": 6
         }
       ],
-      "meta": "Premier League 2026-27 table: Arsenal lead with 37 points, Manchester City 31, Brighton & Hove Albion 30 — Erling Haaland is the top scorer with 15 goals; Matchweek 17 — 26–27 December 2026 and results."
+      "meta": "Premier League 2026-27 table: Arsenal lead with 37 points, Manchester City 31, Brighton & Hove Albion 30 — Erling Haaland is the top scorer with 15 goals; Matchweek 17 — 26–30 December 2026 and results."
     },
     {
       "id": "la-liga",
@@ -314,7 +314,7 @@
       "season": "2026-27",
       "round": "Matchweek 18",
       "next_round": "Matchweek 19 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -619,7 +619,7 @@
       "season": "2026-27",
       "round": "Matchweek 16",
       "next_round": "Matchweek 17 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -924,7 +924,7 @@
       "season": "2026-27",
       "round": "Matchweek 14",
       "next_round": "Matchweek 15 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1205,7 +1205,7 @@
       "season": "2026-27",
       "round": "Matchweek 14",
       "next_round": "Matchweek 15 — date to be confirmed",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Thursday 24 December 2026 — Top scorers: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — Saturday 26 December 2026 — Top scorers: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1737,5 +1737,5 @@
       "meta": "Botola Pro 2026-27 table: Kawkab Marrakech lead with 16 points, CODM Meknès 14, Wydad AC 14 — Imad Riahi is the top scorer with 6 goals; Round 8 — resumes Friday 27 November 2026 (LNFP decision); matches of clubs in African competitions postponed further and results."
     }
   ],
-  "note": "Full tables verified for every league (last checked Thursday 24 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
+  "note": "Full tables verified for every league (last checked Saturday 26 December 2026). Source: ESPN + FRMF.ma for Botola Pro."
 }
